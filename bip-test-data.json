@@ -1,0 +1,4322 @@
+{
+  "format": "bip-test-data",
+  "version": 1,
+  "exportedAt": "2026-12-08T15:58:47.889Z",
+  "appVersion": "1.27.0",
+  "userPassword": "Test12345",
+  "data": {
+    "projects": [
+      {
+        "id": "proj-bipc-piperack-01",
+        "code": "INF-1403-019",
+        "title": "احداث پایپ‌رک فلزی شریانی و نوسازی پل‌های لوله انتقال خوراک واحدهای تفکیک میعانات گازی NF",
+        "contractNumber": "۱۴۰۲/پ/۷۴۲۰",
+        "type": "civil",
+        "location": "سایت ۱ به ۳ پتروشیمی بندر امام - رینگ شریانی خطوط انتقال خوراک فرآورش",
+        "costCenter": "پروژه‌های سرمایه‌ای",
+        "budgetCode": "BGT-1405-CIV-01",
+        "clientDepartment": "شرکت فرآورش بندر امام (واحدهای تفکیک گاز، الفین و آروماتیک)",
+        "clientDepartmentId": "cli-03",
+        "responsiblePerson": "مهندس علیرضا رضایی",
+        "stage": "execution",
+        "contractor": {
+          "name": "شرکت مهندسی و ساختمانی جنوب سدید",
+          "manager": "مهندس احمد کریمی",
+          "phone": "۰۲۱-۸۸۷۶۴۵۲۰",
+          "contractNo": "۱۴۰۲/پ/۷۴۲۰",
+          "representative": "مهندس وحید سعادتی (سرپرست کارگاه)"
+        },
+        "consultant": {
+          "name": "مهندسین مشاور سازه‌پردازان پترو",
+          "supervisor": "دکتر محسن یوسفی",
+          "phone": "۰۲۱-۲۲۶۵۴۱۸۰"
+        },
+        "supervisionBody": {
+          "name": "اداره نظارت بر پروژه‌های عمرانی کارفرما",
+          "representative": "مهندس مریم حسینی"
+        },
+        "contractAmount": 185000000000,
+        "financialAddendumAmount": 24000000000,
+        "newPriceAmount": 8500000000,
+        "startDate": "۱۴۰۳/۰۱/۰۱",
+        "initialEndDate": "۱۴۰۴/۰۱/۰۵",
+        "endDate": "۱۴۰۴/۰۷/۲۸",
+        "initialDurationMonths": 18,
+        "initialDurationDays": 540,
+        "timeExtensions": [
+          {
+            "id": "te-01-1",
+            "title": "الحاقیه زمانی شماره ۱ (تمدید ناشی از معارضین تاسیساتی و رفع موانع شمع‌کوبی)",
+            "durationDays": 115,
+            "durationMonths": 4,
+            "letterNumber": "۱۴۰۳/پ/۲۰۵/ت",
+            "date": "۱۴۰۳/۰۴/۱۸",
+            "revisedEndDate": "۱۴۰۴/۰۴/۳۱",
+            "reason": "برخورد با لایه‌های لجنی و خطوط هیدروکربوری فعال مجاور",
+            "createdAt": "1403-04-18T10:00:00Z"
+          },
+          {
+            "id": "te-01-2",
+            "title": "الحاقیه زمانی شماره ۲ (تمدید ناشی از زمان‌بندی توقف واحدهای فرآورش و ترخیص مقاطع فولادی)",
+            "durationDays": 425,
+            "durationMonths": 14,
+            "letterNumber": "۱۴۰۴/پ/۱۱۸/ت",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "revisedEndDate": "۱۴۰۵/۰۶/۳۱",
+            "reason": "هماهنگی اتصال خطوط با برنامه تعمیرات اساسی (Overhaul) واحدهای آروماتیک و فرآورش",
+            "createdAt": "1404-04-15T10:00:00Z"
+          }
+        ],
+        "linkedProjectId": "proj-bipc-study-piperack-02",
+        "description": "احداث پایپ‌رک فلزی سنگین سه طبقه به طول ۶۲۰ متر، تقویت فونداسیون شمع‌های بتنی درجاریز در مجاورت خطوط فرآیندی فعال، نصب لدر و تراورس‌های فولادی و اجرای رنگ اپوکسی ضدخوردگی در محیط دریایی ماهشهر.",
+        "financialAmendments": [
+          {
+            "id": "fa-01-1",
+            "title": "الحاقیه افزایش احجام شمع‌کوبی و تقویت سازه پایپ‌رک زون شرقی",
+            "type": "addendum",
+            "amount": 24000000000,
+            "letterNumber": "۱۴۰۳/پ/۱۰۴/الف",
+            "date": "۱۴۰۳/۰۴/۱۸",
+            "description": "افزایش احجام خاکبرداری و شمع‌های بتنی درجاریز به دلیل برخورد با لایه‌های لجنی پیش‌بینی نشده (موضوع ماده ۲۹ شرایط عمومی پیمان)",
+            "createdAt": "1403-04-18T10:00:00Z"
+          },
+          {
+            "id": "fa-01-2",
+            "title": "صورتجلسه قیمت جدید پوشش ضدحریق لوله‌های هیدروکربوری (Fireproofing)",
+            "type": "new_price",
+            "amount": 8500000000,
+            "letterNumber": "۱۴۰۳/پ/۳۳۱/ق",
+            "date": "۱۴۰۳/۰۶/۲۵",
+            "description": "تصویب آیتم‌های جدید پوشش فایرپروفینگ اپوکسی اینتومسنت طبق بند ج ماده ۲۹",
+            "createdAt": "1403-06-25T11:30:00Z"
+          }
+        ],
+        "annualBudgets": [
+          {
+            "year": "1402",
+            "approved": 50000000000,
+            "allocated": 48000000000
+          },
+          {
+            "year": "1403",
+            "approved": 77500000000,
+            "allocated": 72000000000
+          },
+          {
+            "year": "1404",
+            "approved": 45000000000,
+            "allocated": 40000000000
+          },
+          {
+            "year": "1405",
+            "approved": 45000000000,
+            "allocated": 38000000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-bp-01",
+            "date": "۱۴۰۳/۰۵/۱۵",
+            "progressPercent": 48,
+            "statusDescription": "اتمام حفاری و بتن‌ریزی ۳۲ حلقه شمع بتنی قطعه میانی؛ آغاز نصب بیس‌پلیت‌ها و ستون‌های فولادی زون A با تاییدیه نظارت کارفرما.",
+            "reporterName": "مهندس علیرضا رضایی (رئیس امور زیربنایی)",
+            "reportType": "monthly",
+            "reportFiles": [
+              {
+                "id": "rf-bp-01-1",
+                "reportType": "monthly",
+                "title": "گزارش ماهانه جامع پیشرفت فیزیکی مرداد ۱۴۰۳",
+                "fileName": "Monthly_Progress_Report_1403_05.pdf",
+                "fileSize": "3.4 MB",
+                "fileType": "pdf",
+                "uploadDate": "۱۴۰۳/۰۵/۱۵"
+              }
+            ],
+            "photos": [],
+            "createdAt": "1403-05-15T08:00:00Z"
+          },
+          {
+            "id": "rep-bp-02",
+            "date": "۱۴۰۳/۰۷/۱۰",
+            "progressPercent": 62.5,
+            "statusDescription": "نصب اسکلت فلزی دهانه‌های اول تا پنجم پایپ‌رک؛ اجرای رنگ‌آمیزی اپوکسی لایه میانی (MIO) و تست تورک بولت‌ها با حضور دستگاه نظارت.",
+            "reporterName": "مهندس مریم حسینی (مدیر پروژه دستگاه نظارت)",
+            "reportType": "weekly",
+            "reportFiles": [
+              {
+                "id": "rf-bp-02-1",
+                "reportType": "weekly",
+                "title": "صورتجلسه و گزارش هفتگی شماره ۲۴ دستگاه نظارت",
+                "fileName": "Weekly_Supervision_Report_No24.docx",
+                "fileSize": "1.8 MB",
+                "fileType": "word",
+                "uploadDate": "۱۴۰۳/۰۷/۱۰"
+              },
+              {
+                "id": "rf-bp-02-2",
+                "reportType": "daily",
+                "title": "شیت وقایع و گزارش روزانه کارگاه (تست تورک)",
+                "fileName": "Daily_Site_Log_14030708.pdf",
+                "fileSize": "850 KB",
+                "fileType": "pdf",
+                "uploadDate": "۱۴۰۳/۰۷/۰۸"
+              }
+            ],
+            "photos": [
+              {
+                "id": "ph-bp-01",
+                "title": "نصب دهانه سوم پایپ‌رک و تورک‌کشی پیچ‌های اتصال",
+                "date": "۱۴۰۳/۰۷/۰۸",
+                "dataUrl": "",
+                "description": "کنترل گشتاور آچارکشی پیچ‌های گرید ۱۰.۹ با نظارت مهندسین مشاور سازه‌پردازان پترو"
+              }
+            ],
+            "createdAt": "1403-07-10T14:30:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 18,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 34,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 30,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 42,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 37,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 32,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 45,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 40,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 59,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 44,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 62,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-piperack-01-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 100,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          }
+        ],
+        "issues": [
+          {
+            "id": "iss-bp-01",
+            "title": "معارض خط لوله گاز مایع ۲۴ اینچ در تراز منفی ۳ متری فونداسیون پایه P3",
+            "description": "در حین حفر شمع‌های پایه P3 خط لوله انتقال بوتان در مجاورت گمانه شناسایی شد که نیازمند غلاف بتنی محافظتی و سونداژ دستی بود.",
+            "severity": "critical",
+            "pillar": "contractor",
+            "assignee": "مهندس وحید سعادتی (سرپرست کارگاه)",
+            "requiredAction": "سونداژ دستی حریم لوله و نصب غلاف بتنی محافظتی با تایید مهندسی فرآورش",
+            "dueDate": "۱۴۰۳/۰۸/۰۵",
+            "status": "in_progress",
+            "createdAt": "1403-06-25T14:20:00Z"
+          },
+          {
+            "id": "iss-bp-02",
+            "title": "تاخیر در ابلاغ نقشه‌های تاییدشده اتصالات بادبندی تیرهای رابط طبقه سوم",
+            "description": "دفتر فنی مشاور سازه‌پردازان پترو در حال بررسی بازنگری بارگذاری بادهای خوریات است.",
+            "severity": "high",
+            "pillar": "supervision",
+            "assignee": "دکتر محسن یوسفی (مشاور سازه‌پردازان پترو)",
+            "requiredAction": "جلسه اضطراری و ابلاغ نهایی شیت‌های بازنگری‌شده به کارگاه",
+            "dueDate": "۱۴۰۳/۰۸/۱۵",
+            "status": "open",
+            "createdAt": "1403-07-02T10:00:00Z"
+          },
+          {
+            "id": "iss-bp-03",
+            "title": "صدور پروانه کار گرم (PTW) در محدوده فلرینگ واحد آروماتیک",
+            "description": "عملیات جوشکاری فلنج‌ها در مجاورت واحد نیازمند تاییدیه ایمنی و شیفت بدون تولید است.",
+            "severity": "medium",
+            "pillar": "client_monitoring",
+            "assignee": "مهندس نوید ایزدی (سرپرست ایمنی و بهداشت امور زیربنایی)",
+            "requiredAction": "هماهنگی با مدیریت HSE و بهره‌برداری شرکت فرآورش جهت صدور مجوز شبانه",
+            "dueDate": "۱۴۰۳/۰۶/۳۰",
+            "status": "resolved",
+            "resolutionNote": "مجوز کار گرم شبانه با استقرار تیم آتش‌نشانی و تست پیوسته گاز صادر گردید.",
+            "resolvedDate": "۱۴۰۳/۰۶/۲۹",
+            "createdAt": "1403-06-10T08:00:00Z"
+          }
+        ],
+        "statements": [
+          {
+            "id": "st-bp-01",
+            "statementNo": "صورت‌وضعیت کارکرد موقت شماره ۱",
+            "startDate": "۱۴۰۲/۰۷/۰۱",
+            "endDate": "۱۴۰۲/۰۹/۳۰",
+            "period": "از ۱۴۰۲/۰۷/۰۱ تا ۱۴۰۲/۰۹/۳۰",
+            "date": "۱۴۰۲/۱۰/۱۵",
+            "periodAmount": 28000000000,
+            "status": "approved",
+            "attachmentName": "صورت_وضعیت_۱_پایپ_رک_فرآورش.pdf",
+            "notes": "شامل تجهیز کارگاه، خاکبرداری ترانشه و حفر شمع‌های بتنی فاز اول",
+            "advanceRecoveryAmount": 3300000000
+          },
+          {
+            "id": "st-bp-02",
+            "statementNo": "صورت‌وضعیت کارکرد موقت شماره ۲",
+            "startDate": "۱۴۰۲/۱۰/۰۱",
+            "endDate": "۱۴۰۲/۱۲/۲۹",
+            "period": "از ۱۴۰۲/۱۰/۰۱ تا ۱۴۰۲/۱۲/۲۹",
+            "date": "۱۴۰۲/۱۲/۲۰",
+            "periodAmount": 34000000000,
+            "status": "approved",
+            "attachmentName": "صورت_وضعیت_۲_تایید_مشاور_سازه‌پردازان.pdf",
+            "notes": "بتن‌ریزی فونداسیون‌ها و ساخت قطعات اسکلت فلزی در کارخانه اهواز",
+            "advanceRecoveryAmount": 4000000000
+          },
+          {
+            "id": "st-bp-03",
+            "statementNo": "صورت‌وضعیت کارکرد موقت شماره ۳",
+            "startDate": "۱۴۰۳/۰۱/۰۱",
+            "endDate": "۱۴۰۳/۰۳/۳۱",
+            "period": "از ۱۴۰۳/۰۱/۰۱ تا ۱۴۰۳/۰۳/۳۱",
+            "date": "۱۴۰۳/۰۴/۰۵",
+            "periodAmount": 38500000000,
+            "status": "approved",
+            "attachmentName": "صورت_وضعیت_۳_امور_مالی_پتروشیمی.pdf",
+            "notes": "نصب ستون‌ها، تیرهای طبقه اول و دوم و رنگ‌آمیزی اولیه",
+            "advanceRecoveryAmount": 4600000000
+          },
+          {
+            "id": "st-bp-04",
+            "statementNo": "صورت‌وضعیت کارکرد موقت شماره ۴",
+            "statementType": "regular",
+            "startDate": "۱۴۰۳/۰۴/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۱",
+            "period": "از ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+            "date": "۱۴۰۳/۰۷/۱۰",
+            "periodAmount": 41000000000,
+            "status": "approved",
+            "attachmentName": "صورت_وضعیت_۴_مهر_نظارت_عالیه.pdf",
+            "notes": "تکمیل اسکلت فلزی زون A و اجرای شبکه ارتینگ پایپ‌رک",
+            "advanceRecoveryAmount": 4900000000
+          },
+          {
+            "id": "st-bp-adj-01",
+            "statementNo": "صورت‌وضعیت تعدیل قطعی نیمه اول ۱۴۰۳",
+            "statementType": "adjustment",
+            "startDate": "۱۴۰۳/۰۱/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۱",
+            "period": "از ۱۴۰۳/۰۱/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+            "date": "۱۴۰۳/۰۶/۲۰",
+            "periodAmount": 14500000000,
+            "status": "approved",
+            "attachmentName": "تعدیل_قطعی_نیمه_اول_۱۴۰۳_پایپ_رک.pdf",
+            "notes": "محاسبه شده بر مبنای شاخص‌های قطعی سازمان برنامه برای رشته ابنیه و مکانیک",
+            "adjustmentDetails": {
+              "baseQuarter": "دوره مبنای ۱۴۰۱/۱۰/۰۱",
+              "currentQuarter": "دوره تعدیل ۱۴۰۳/۰۱/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+              "indexField": "ابنیه و تاسیسات مکانیکی"
+            }
+          },
+          {
+            "id": "st-bp-05",
+            "statementNo": "صورت‌وضعیت کارکرد موقت شماره ۵",
+            "statementType": "regular",
+            "startDate": "۱۴۰۳/۰۷/۰۱",
+            "endDate": "۱۴۰۴/۰۲/۳۱",
+            "period": "از ۱۴۰۳/۰۷/۰۱ تا ۱۴۰۴/۰۲/۳۱",
+            "date": "۱۴۰۴/۰۳/۰۵",
+            "periodAmount": 22000000000,
+            "status": "approved",
+            "attachmentName": "صورت_وضعیت_۵_پایپ_رک_فرآورش.pdf",
+            "notes": "تکمیل نصب اسکلت فلزی زون B و اجرای پوشش ضدحریق",
+            "advanceRecoveryAmount": 2600000000
+          },
+          {
+            "id": "st-bp-06",
+            "statementNo": "صورت‌وضعیت کارکرد موقت شماره ۶",
+            "statementType": "regular",
+            "startDate": "۱۴۰۵/۰۱/۰۱",
+            "endDate": "۱۴۰۵/۰۴/۳۱",
+            "period": "از ۱۴۰۵/۰۱/۰۱ تا ۱۴۰۵/۰۴/۳۱",
+            "date": "۱۴۰۵/۰۵/۰۵",
+            "periodAmount": 24000000000,
+            "status": "approved",
+            "attachmentName": "صورت_وضعیت_۶_پایپ_رک_۱۴۰۵.pdf",
+            "notes": "نصب ساپورت‌های شریانی و تست نهایی جوش زون شرقی در سال مالی ۱۴۰۵",
+            "advanceRecoveryAmount": 0
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-bp-01",
+            "voucherNo": "سند-۱۴۰۲/۸۷۱",
+            "date": "۱۴۰۲/۰۸/۱۰",
+            "amount": 22000000000,
+            "subject": "پرداخت قسط اول پیش‌پرداخت قرارداد پس از اخذ ضمانت‌نامه معتبر بانکی",
+            "notes": "ضمانت‌نامه بانک تجارت شعبه بندر امام"
+          },
+          {
+            "id": "pay-bp-02",
+            "voucherNo": "سند-۱۴۰۲/۱۲۴۰",
+            "date": "۱۴۰۲/۱۱/۰۵",
+            "amount": 21000000000,
+            "subject": "تسویه صورت‌وضعیت کارکرد موقت شماره ۱ پس از کسر پیش‌پرداخت و سپرده",
+            "statementId": "st-bp-01"
+          },
+          {
+            "id": "pay-bp-03",
+            "voucherNo": "سند-۱۴۰۳/۰۱۸۰",
+            "date": "۱۴۰۳/۰۱/۲۵",
+            "amount": 25000000000,
+            "subject": "تسویه صورت‌وضعیت کارکرد موقت شماره ۲",
+            "statementId": "st-bp-02"
+          },
+          {
+            "id": "pay-bp-04",
+            "voucherNo": "سند-۱۴۰۳/۰۴۱۱",
+            "date": "۱۴۰۳/۰۴/۲۸",
+            "amount": 28000000000,
+            "subject": "پرداخت صورت‌وضعیت شماره ۳ دوره بهار ۱۴۰۳",
+            "statementId": "st-bp-03"
+          },
+          {
+            "id": "pay-bp-05",
+            "voucherNo": "سند-۱۴۰۳/۰۷۸۰",
+            "date": "۱۴۰۳/۰۷/۱۵",
+            "amount": 27000000000,
+            "subject": "علی‌الحساب صورت‌وضعیت موقت شماره ۴ دوره تابستان ۱۴۰۳",
+            "statementId": "st-bp-04"
+          },
+          {
+            "id": "pay-bp-06",
+            "voucherNo": "سند-۱۴۰۴/۰۳۱۵",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "amount": 24000000000,
+            "subject": "تسویه صورت‌وضعیت شماره ۵ دوره بهار ۱۴۰۴",
+            "statementId": "st-bp-05"
+          },
+          {
+            "id": "pay-bp-07",
+            "voucherNo": "سند-۱۴۰۴/۰۸۲۰",
+            "date": "۱۴۰۴/۰۸/۲۰",
+            "amount": 16000000000,
+            "subject": "پرداخت مابه‌التفاوت تعدیل و کسورات قانونی پاییز ۱۴۰۴",
+            "statementId": "st-bp-adj-01"
+          },
+          {
+            "id": "pay-bp-08",
+            "voucherNo": "سند-۱۴۰۵/۰۲۱۰",
+            "date": "۱۴۰۵/۰۲/۱۰",
+            "amount": 15000000000,
+            "subject": "پرداخت علی‌الحساب کارکرد سال مالی جاری ۱۴۰۵"
+          },
+          {
+            "id": "pay-bp-09",
+            "voucherNo": "سند-۱۴۰۵/۰۵۱۸",
+            "date": "۱۴۰۵/۰۵/۱۸",
+            "amount": 16000000000,
+            "subject": "پرداخت صورت‌وضعیت شماره ۶ دوره بهار و تابستان ۱۴۰۵",
+            "statementId": "st-bp-06"
+          }
+        ],
+        "attachments": [
+          {
+            "id": "att-bp-01",
+            "title": "دفترچه پیمان و شرایط عمومی و خصوصی قرارداد",
+            "category": "contract",
+            "fileName": "Contract_Piperack_Faravaresh_1402.pdf",
+            "fileSize": "5.2 MB",
+            "uploadDate": "۱۴۰۲/۰۷/۱۶",
+            "notes": "شامل اسناد ضمانت‌نامه و شرایط اختصاصی کار در سایت پتروشیمی"
+          },
+          {
+            "id": "att-bp-02",
+            "title": "برنامه زمان‌بندی تفصیلی پروژه در محیط پریماورا (P6/MSP)",
+            "category": "schedule_msp",
+            "fileName": "Schedule_BIPC_Piperack_Rev04.mpp",
+            "fileSize": "2.1 MB",
+            "uploadDate": "۱۴۰۳/۰۴/۱۰",
+            "notes": "فایل زمانبندی مصوب خط مبنا ۲ با تایید کنترل پروژه"
+          },
+          {
+            "id": "att-bp-03",
+            "title": "نقشه‌های اجرایی فاز ۲ سازه فلزی و فونداسیون شمع‌ها",
+            "category": "drawing",
+            "fileName": "Structural_Piperack_BIPC_Site1.dwg",
+            "fileSize": "19.8 MB",
+            "uploadDate": "۱۴۰۲/۰۹/۰۴",
+            "notes": "نقشه‌های مهر و امضا شده مهندسین مشاور سازه‌پردازان پترو"
+          }
+        ],
+        "createdAt": "1402-07-15T08:00:00Z",
+        "updatedAt": "1403-07-18T11:45:00Z",
+        "risks": [
+          {
+            "id": "rsk-bipc-01",
+            "code": "RSK-01",
+            "title": "برخورد با خطوط لوله فرآیندی مدفون گاز و مایعات هیدروکربوری حین کوبش شمع‌ها",
+            "category": "technical",
+            "description": "احتمال وجود کابل‌های فشار متوسط و خطوط لوله زیرزمینی ثبت‌نشده در نقشه‌های قدیمی ازبیلت سایت ۱ در تراز منفی ۳ الی ۵ متری حین عملیات پایل‌کوبی پایه‌ها.",
+            "rootCause": "مغایرت نقشه‌های تاریخی سایت پتروشیمی با تغییرات لایه‌ای ۴۰ سال گذشته",
+            "impactDescription": "خطر نشت مواد قابل اشتعال، توقف فوری عملیات کارگاهی و تاخیر در برنامه زمان‌بندی",
+            "probability": 4,
+            "impact": 5,
+            "score": 20,
+            "severityLevel": "critical",
+            "estimatedCostImpact": 15000000000,
+            "emv": 9750000000,
+            "scheduleDelayDays": 45,
+            "strategy": "avoid",
+            "mitigationPlan": "اجرای اسکن ژئورادار سه‌بعدی (GPR) در تمام آکس‌های ستون‌ها، حفر گمانه‌های سونداژ دستی تا عمق ۳ متری پیش از ورود دستگاه حفاری و هماهنگی کامل با حراست و HSE.",
+            "contingencyPlan": "استقرار اکیپ واکنش سریع آتش‌نشانی، آماده‌باش کلمپ‌های مسدودکننده اضطراری و تعبیه مسیر انحرافی لوله‌ها.",
+            "earlyWarningTrigger": "مشاهده نوارهای هشدار، بوی ترکیبات هیدروکربوری یا تغییر ناگهانی مقاومت خاک در ترانشه‌ها.",
+            "owner": "مهندس علیرضا رضایی (رئیس امور زیربنایی)",
+            "dueDate": "۱۴۰۳/۰۸/۲۵",
+            "residualProbability": 2,
+            "residualImpact": 3,
+            "residualScore": 6,
+            "status": "active",
+            "notes": "صورتجلسه هماهنگی ایمنی با شرکت فرآورش در مهرماه ۱۴۰۳ امضا شد.",
+            "createdAt": "۱۴۰۲/۰۸/۱۰"
+          },
+          {
+            "id": "rsk-bipc-02",
+            "code": "RSK-02",
+            "title": "نوسانات ارزی و تاخیر در ترخیص مقاطع فولادی سنگین H-Beam و پیچ‌های گرید ۱۰.۹",
+            "category": "financial",
+            "description": "افزایش نرخ برابری ارز و تاخیر در صدور حواله‌های ارزی بانکی ممکن است موجب وقفه در تامین فولادهای آلیاژی مقاوم در برابر اتمسفر ساحلی گردد.",
+            "rootCause": "محدودیت‌های تخصیص ارز وارداتی برای مقاطع ویژه پایپ‌رک‌های بار سنگین",
+            "impactDescription": "کندی در پیشرفت فیزیکی نصب اسکلت فلزی و افزایش ادعاهای مالی پیمانکار (Claim)",
+            "probability": 4,
+            "impact": 4,
+            "score": 16,
+            "severityLevel": "critical",
+            "estimatedCostImpact": 22000000000,
+            "emv": 14300000000,
+            "scheduleDelayDays": 30,
+            "strategy": "mitigate",
+            "mitigationPlan": "پرداخت پیش‌پیش حواله‌های خرید مصالح از طریق حساب امانی پروژه و هماهنگی با بازرگانی کارفرما جهت ثبت سفارش یکپارچه.",
+            "contingencyPlan": "استفاده از سازندگان داخلی مورد تایید وندور لیست پتروشیمی با طراحی جایگزین تیرورق تیرهای اصلی (Built-up Sections).",
+            "earlyWarningTrigger": "تاخیر بیش از ۱۵ روز در اعلامیه بارگیری از بندر مبدا.",
+            "owner": "مهندس سارا شریفی (کارشناس ارشد قراردادها و امور مالی)",
+            "dueDate": "۱۴۰۳/۰۹/۱۰",
+            "residualProbability": 2,
+            "residualImpact": 2,
+            "residualScore": 4,
+            "status": "active",
+            "createdAt": "۱۴۰۲/۰۹/۰۱"
+          }
+        ],
+        "media": [
+          {
+            "id": "med-bp-01",
+            "type": "photo",
+            "title": "نصب دهانه سوم پایپ‌رک فلزی شریانی با جرثقیل ۱۶۰ تن پتروشیمی",
+            "date": "۱۴۰۳/۰۷/۱۴",
+            "url": "",
+            "description": "استقرار تیرهای اصلی سازه فولادی در شیفت شب جهت حفظ الزامات ایمنی و عدم تداخل با ترافیک تانکرهای فرآورش.",
+            "category": "technical",
+            "author": "مهندس علیرضا رضایی (رئیس امور زیربنایی)",
+            "tags": [
+              "پایپ‌رک",
+              "سازه فلزی",
+              "جرثقیل سنگین",
+              "شیفت شب"
+            ],
+            "fileSize": "3.4 MB",
+            "createdAt": "1403-07-14T21:30:00Z"
+          },
+          {
+            "id": "med-bp-02",
+            "type": "video",
+            "title": "تصویربرداری هوایی هلی‌شات از مسیر رینگ پایپ‌رک سایت ۱ به سایت ۳",
+            "date": "۱۴۰۳/۰۷/۲۵",
+            "url": "",
+            "thumbnailUrl": "",
+            "description": "پرواز هلی‌شات با کیفیت 4K جهت پایش پیشرفت عملیات نصب اسکلت، فونداسیون شمع‌ها و بررسی حریم ایمنی خطوط لوله خوراک.",
+            "category": "aerial_drone",
+            "author": "واحد مستندسازی هوایی امور زیربنایی BIPC",
+            "tags": [
+              "هلی‌شات",
+              "پایش هوایی",
+              "سایت پتروشیمی"
+            ],
+            "duration": "01:45",
+            "fileSize": "18.2 MB",
+            "videoSource": "upload",
+            "createdAt": "1403-07-25T10:15:00Z"
+          },
+          {
+            "id": "med-bp-03",
+            "type": "photo",
+            "title": "آزمون‌های غیرمخرب التراسونیک (UT) جوش اتصالات تیرهای اصلی",
+            "date": "۱۴۰۳/۰۶/۱۰",
+            "url": "",
+            "description": "بازرسی کیفیت جوش نفوذی سرتیرها توسط کارشناسان شرکت بازرسی فنی آزمون‌گستر جنوب با تاییدیه ۱۰۰٪.",
+            "category": "inspection",
+            "author": "مهندس پژمان ناصری (آزمون‌گستر جنوب)",
+            "tags": [
+              "کنترل کیفیت",
+              "آزمون NDT",
+              "جوشکاری سازه"
+            ],
+            "fileSize": "2.8 MB",
+            "createdAt": "1403-06-10T08:20:00Z"
+          }
+        ],
+        "timeExtensionDays": 540,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 202000000000,
+          "paidTotal": 194000000000
+        },
+        "milestones": [
+          {
+            "id": "ms-bp-1",
+            "title": "تکمیل فونداسیون‌های پایپ‌رک",
+            "plannedDate": "۱۴۰۳/۱۰/۳۰",
+            "actualDate": "۱۴۰۳/۱۱/۱۵",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "ms-bp-2",
+            "title": "نصب سازه‌ی فلزی و پل‌های لوله",
+            "plannedDate": "۱۴۰۴/۰۴/۳۰",
+            "actualDate": "۱۴۰۴/۰۶/۱۰",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "ms-bp-3",
+            "title": "تحویل موقت",
+            "plannedDate": "۱۴۰۴/۰۷/۲۸",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "baselineCurve": [
+          {
+            "id": "bc-bp-1",
+            "date": "۱۴۰۳/۰۶/۳۱",
+            "plannedPercent": 15
+          },
+          {
+            "id": "bc-bp-2",
+            "date": "۱۴۰۳/۱۲/۲۹",
+            "plannedPercent": 40
+          },
+          {
+            "id": "bc-bp-3",
+            "date": "۱۴۰۴/۰۴/۳۱",
+            "plannedPercent": 72
+          },
+          {
+            "id": "bc-bp-4",
+            "date": "۱۴۰۴/۰۷/۲۸",
+            "plannedPercent": 100
+          }
+        ],
+        "guarantees": [
+          {
+            "id": "gr-bp-1",
+            "type": "performance",
+            "referenceNo": "ب‌م/۴۵۸۲۱۰",
+            "issuer": "بانک ملت شعبه ماهشهر",
+            "amount": 9250000000,
+            "issueDate": "۱۴۰۲/۱۰/۰۱",
+            "expiryDate": "۱۴۰۵/۰۹/۲۵",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "gr-bp-2",
+            "type": "advance_payment",
+            "referenceNo": "ب‌م/۴۵۸۲۹۷",
+            "issuer": "بانک ملت شعبه ماهشهر",
+            "amount": 22000000000,
+            "issueDate": "۱۴۰۲/۰۸/۰۵",
+            "expiryDate": "۱۴۰۶/۰۳/۳۱",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "gr-bp-3",
+            "type": "insurance_car",
+            "referenceNo": "CAR-1403-7781",
+            "issuer": "بیمه ایران",
+            "amount": 185000000000,
+            "issueDate": "۱۴۰۴/۰۹/۱۵",
+            "expiryDate": "۱۴۰۵/۰۹/۱۵",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "hseIncidents": [
+          {
+            "id": "hse-bp-1",
+            "date": "۱۴۰۵/۰۷/۲۵",
+            "type": "lost_time",
+            "title": "سقوط از ارتفاع حین نصب سینی کابل",
+            "lostDays": 12,
+            "status": "closed",
+            "correctiveAction": "الزام هارنس دوطرفه و بازرسی روزانه‌ی داربست",
+            "closedDate": "۱۴۰۵/۰۸/۱۰",
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "hse-bp-2",
+            "date": "۱۴۰۵/۰۸/۲۰",
+            "type": "near_miss",
+            "title": "سقوط ابزار از تراز ۱۲ متری",
+            "status": "closed",
+            "closedDate": "۱۴۰۵/۰۸/۲۲",
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "hse-bp-3",
+            "date": "۱۴۰۵/۰۶/۱۰",
+            "type": "first_aid",
+            "title": "بریدگی دست حین برش‌کاری",
+            "status": "open",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "ncrs": [
+          {
+            "id": "ncr-bp-1",
+            "ncrNo": "NCR-PR-014",
+            "title": "کمبود ضخامت رنگ اپوکسی سازه‌ی پل لوله",
+            "date": "۱۴۰۵/۰۸/۰۵",
+            "severity": "major",
+            "raisedBy": "دستگاه نظارت",
+            "dueDate": "۱۴۰۵/۰۸/۳۰",
+            "status": "open",
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "ncr-bp-2",
+            "ncrNo": "NCR-PR-009",
+            "title": "عدم تطابق گشتاور پیچ‌های اتصال",
+            "date": "۱۴۰۵/۰۵/۱۲",
+            "severity": "minor",
+            "raisedBy": "کنترل کیفیت پیمانکار",
+            "dueDate": "۱۴۰۵/۰۵/۳۰",
+            "status": "closed",
+            "closedDate": "۱۴۰۵/۰۵/۲۸",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "hseManHours": 420000,
+        "stakeholderRegister": [
+          {
+            "id": "stk-bp-1",
+            "name": "مدیریت بهره‌برداری واحد NF",
+            "role": "client",
+            "classification": "internal",
+            "power": "high",
+            "interest": "high",
+            "quadrant": "manage_closely",
+            "currentEngagement": "neutral",
+            "desiredEngagement": "supportive",
+            "keyRequirements": "تحویل به‌موقع و بدون اختلال در بهره‌برداری واحدها",
+            "impactOnProject": "تأیید مجوزهای کار و پذیرش نهایی",
+            "engagementStrategy": "جلسه‌ی هماهنگی دوهفته‌ای برای زمان‌بندی تای‌این‌ها",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ]
+      },
+      {
+        "id": "proj-bipc-study-piperack-02",
+        "code": "INF-1402-045",
+        "title": "مطالعات جامع ژئوتکنیک، تحلیل بارگذاری دینامیکی و مقاوم‌سازی لرزه‌ای پایپ‌رک‌های شریانی",
+        "contractNumber": "۱۴۰۲/م/۳۱۸۰",
+        "type": "study",
+        "location": "سایت ۱ و ۲ پتروشیمی بندر امام - حاشیه خوریات خورموسی",
+        "costCenter": "جاری",
+        "budgetCode": "BGT-1403-STD-01",
+        "clientDepartment": "شرکت فرآورش بندر امام (واحدهای تفکیک گاز، الفین و آروماتیک)",
+        "clientDepartmentId": "cli-03",
+        "responsiblePerson": "مهندس کیوان صبوری",
+        "stage": "final_handover",
+        "contractor": {
+          "name": "شرکت عمران و ژئوتکنیک ساحل نیلگون",
+          "manager": "مهندس محمدرضا داوودی",
+          "phone": "۰۶۱-۵۲۳۴۱۱۹۰",
+          "contractNo": "۱۴۰۲/م/۳۱۸۰",
+          "representative": "مهندس علی پناهی (سرپرست کارگاه حفاری)"
+        },
+        "consultant": {
+          "name": "مهندسین مشاور ژئوتکنیک و زمین‌پایدار زاگرس",
+          "supervisor": "دکتر کاوه رستگار",
+          "phone": "۰۲۱-۸۸۶۵۱۱۰۲"
+        },
+        "supervisionBody": {
+          "name": "شرکت بازرسی فنی و کنترل کیفیت آزمون‌گستر جنوب",
+          "representative": "مهندس پژمان ناصری"
+        },
+        "contractAmount": 24500000000,
+        "startDate": "۱۴۰۳/۰۲/۰۱",
+        "endDate": "۱۴۰۴/۰۸/۲۸",
+        "initialDurationMonths": 11,
+        "initialDurationDays": 320,
+        "timeExtensions": [],
+        "linkedProjectId": "proj-bipc-piperack-01",
+        "description": "حفر ۱۲ حلقه گمانه ۶۰ متری در خاک‌های نرم لایه‌ای ساحلی ماهشهر، نمونه‌گیری شلبی، آزمایش‌های بارگذاری دینامیکی شمع و مدل‌سازی ارتعاشات باد خوریات.",
+        "annualBudgets": [
+          {
+            "year": "1402",
+            "approved": 24500000000,
+            "allocated": 24500000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-st-bp-01",
+            "date": "۱۴۰۲/۱۱/۲۵",
+            "progressPercent": 100,
+            "statusDescription": "تحویل نسخه نهایی دفترچه محاسبات ژئوتکنیک، نتایج لاگ گمانه‌ها و نقشه‌های تیپ شمع‌های اصطکاکی به کارفرما؛ تصویب در کمیته فنی پتروشیمی.",
+            "reporterName": "مهندس کیوان صبوری (کارشناس ارشد ژئوتکنیک)",
+            "photos": [],
+            "createdAt": "1402-11-25T14:00:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 25,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 32,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 28,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 49,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 35,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 30,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 52,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 38,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 57,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 51,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 60,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-study-piperack-02-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 54,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          }
+        ],
+        "issues": [
+          {
+            "id": "iss-st-bp-01",
+            "title": "بالا آمدن آب زیرزمینی شور خورموسی در گمانه‌های حفاری شماره ۴ و ۵",
+            "description": "نفوذ آب شور با هدایت الکتریکی بالا نیازمند تغییر تیپ سیمان فونداسیون شمع‌ها به تیپ ۵ ضد سولفات و افزایش ضخامت کاور بتن بود.",
+            "severity": "high",
+            "pillar": "supervision",
+            "assignee": "دکتر کاوه رستگار (مشاور ژئوتکنیک زاگرس)",
+            "requiredAction": "اصلاح گزارش فنی مقاومت مصالح و تایید عیار سیمان ضدسولفات",
+            "dueDate": "۱۴۰۲/۰۶/۱۵",
+            "status": "resolved",
+            "resolutionNote": "مشخصات بتن به مقاومت C40 و سیمان پوزولانی ضد سولفات با کاور ۷ سانتی‌متر ارتقا یافت.",
+            "resolvedDate": "۱۴۰۲/۰۶/۱۰",
+            "createdAt": "1402-05-20T10:00:00Z"
+          }
+        ],
+        "statements": [
+          {
+            "id": "st-std-bp-01",
+            "statementNo": "صورت‌وضعیت قطعی حق‌الزحمه خدمات مطالعات ژئوتکنیک",
+            "startDate": "۱۴۰۲/۰۱/۰۱",
+            "endDate": "۱۴۰۲/۱۲/۲۹",
+            "period": "از ۱۴۰۲/۰۱/۰۱ تا ۱۴۰۲/۱۲/۲۹",
+            "date": "۱۴۰۲/۱۲/۱۰",
+            "periodAmount": 24500000000,
+            "status": "approved",
+            "attachmentName": "صورت_وضعیت_قطعی_مطالعات_ژئوتکنیک_پایپ_رک.pdf",
+            "notes": "تسویه کامل پس از تایید گزارش نهایی توسط کمیته فنی"
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-std-bp-01",
+            "voucherNo": "سند-۱۴۰۲/۲۱۵",
+            "date": "۱۴۰۲/۰۳/۱۰",
+            "amount": 6000000000,
+            "subject": "پیش‌پرداخت قرارداد مطالعاتی ژئوتکنیک"
+          },
+          {
+            "id": "pay-std-bp-02",
+            "voucherNo": "سند-۱۴۰۲/۶۸۰",
+            "date": "۱۴۰۲/۰۷/۱۵",
+            "amount": 10000000000,
+            "subject": "پرداخت مرحله اول تحویل لاگ گمانه‌ها و آزمایش‌های صحرایی"
+          },
+          {
+            "id": "pay-std-bp-03",
+            "voucherNo": "سند-۱۴۰۲/۱۲۹۰",
+            "date": "۱۴۰۲/۱۲/۲۰",
+            "amount": 8500000000,
+            "subject": "تسویه نهایی حق‌الزحمه مطالعات و آزادسازی سپرده حسن انجام کار"
+          }
+        ],
+        "attachments": [
+          {
+            "id": "att-std-bp-01",
+            "title": "گزارش نهایی مطالعات ژئوتکنیک و باربری شمع‌های بتنی ساحلی",
+            "category": "technical_spec",
+            "fileName": "Geotechnical_Final_Report_BIPC_Piperack.pdf",
+            "fileSize": "28.5 MB",
+            "uploadDate": "۱۴۰۲/۱۱/۲۰",
+            "notes": "شامل تحلیل نشست خاک، آزمایش‌های CPTu و نمودارهای بار-تغییر مکان شمع"
+          }
+        ],
+        "createdAt": "1402-01-15T08:00:00Z",
+        "updatedAt": "1402-12-20T10:00:00Z",
+        "risks": [
+          {
+            "id": "rsk-geo-01",
+            "code": "RSK-01",
+            "title": "پدیده روانگرایی لایه‌های ماسه‌ای لای‌دار بستر حاشیه خورموسی حین زلزله محتمل",
+            "category": "technical",
+            "description": "وجود لایه‌های سست اشباع در اعماق ۵ تا ۱۲ متری ممکن است موجب افت ناگهانی مقاومت برشی و نشست غیریکنواخت فونداسیون پایه‌ها شود.",
+            "rootCause": "سطح بالای آب زیرزمینی شور و رسوبات جوان دلتایی خلیج فارس",
+            "impactDescription": "نیاز به افزایش عمق شمع‌ها و اجرای تزریق سیمان بهسازی خاک",
+            "probability": 3,
+            "impact": 4,
+            "score": 12,
+            "severityLevel": "high",
+            "estimatedCostImpact": 9000000000,
+            "emv": 4050000000,
+            "scheduleDelayDays": 20,
+            "strategy": "mitigate",
+            "mitigationPlan": "انجام آزمایش‌های لرزه‌ای درون‌چاهی (Downhole) و توصیه شمع‌های اصطکاکی با طول بیش از ۲۴ متر در گزارش مشاور زاگرس.",
+            "contingencyPlan": "افزایش تعداد شمع‌ها در هر سرشمع و استفاده از شمع‌های مایل در آکس‌های انتهایی.",
+            "earlyWarningTrigger": "مقادیر آزمون نفوذ استاندارد SPT کمتر از ۱۰ در اعماق بحرانی.",
+            "owner": "مهندس کیوان صبوری (کارشناس ارشد ژئوتکنیک)",
+            "dueDate": "۱۴۰۲/۱۰/۱۵",
+            "residualProbability": 1,
+            "residualImpact": 2,
+            "residualScore": 2,
+            "status": "closed",
+            "createdAt": "۱۴۰۲/۰۲/۱۵"
+          }
+        ],
+        "media": [],
+        "timeExtensionDays": 0,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 24500000000,
+          "paidTotal": 24500000000
+        },
+        "milestones": [
+          {
+            "id": "ms-sp-1",
+            "title": "تحویل گزارش نهایی مطالعات",
+            "plannedDate": "۱۴۰۴/۰۸/۲۸",
+            "actualDate": "۱۴۰۴/۰۸/۲۰",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "guarantees": [
+          {
+            "id": "gr-sp-1",
+            "type": "performance",
+            "referenceNo": "ت‌ج/۲۲۱۰۹",
+            "issuer": "بانک تجارت",
+            "amount": 1200000000,
+            "issueDate": "۱۴۰۲/۰۳/۰۱",
+            "expiryDate": "۱۴۰۵/۰۲/۳۱",
+            "status": "released",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ]
+      },
+      {
+        "id": "proj-bipc-cooling-water-03",
+        "code": "INF-1403-024",
+        "title": "نوسازی و تعویض خطوط لوله آب خنک‌کننده صنعتی (Cooling Water) و حوضچه پمپاژ آب‌شیرین‌کن",
+        "contractNumber": "۱۴۰۳/پ/۵۵۱۲",
+        "type": "civil",
+        "location": "سایت ۴ پتروشیمی بندر امام - تصفیه‌خانه آب صنعتی و واحدهای آب‌نیرو",
+        "costCenter": "پروژه‌های سرمایه‌ای",
+        "budgetCode": "BGT-1403-CIV-02",
+        "clientDepartment": "شرکت آب‌نیرو بندر امام (تولید و توزیع یوتیلیتی)",
+        "clientDepartmentId": "cli-01",
+        "responsiblePerson": "مهندس رضا شمس",
+        "stage": "execution",
+        "contractor": {
+          "name": "شرکت مهندسی و بازرگانی تجهیزگستر اروند",
+          "manager": "مهندس بابک توکلی",
+          "phone": "۰۶۱-۵۳۳۲۴۱۸۸",
+          "contractNo": "۱۴۰۳/پ/۵۵۱۲",
+          "representative": "مهندس رضا نادری (مدیر پروژه پیمانکار)"
+        },
+        "consultant": {
+          "name": "مهندسین مشاور آب و محیط‌زیست خلیج فارس",
+          "supervisor": "دکتر فرشاد افشار",
+          "phone": "۰۲۱-۸۸۴۳۲۱۹۰"
+        },
+        "supervisionBody": {
+          "name": "امور آب و انرژی (یوتیلیتی)",
+          "representative": "مهندس بیژن کیانی"
+        },
+        "contractAmount": 142000000000,
+        "financialAddendumAmount": 18000000000,
+        "newPriceAmount": 6200000000,
+        "startDate": "۱۴۰۳/۰۳/۰۱",
+        "initialEndDate": "۱۴۰۴/۰۱/۳۱",
+        "endDate": "۱۴۰۴/۰۹/۲۸",
+        "initialDurationMonths": 12,
+        "initialDurationDays": 365,
+        "timeExtensions": [
+          {
+            "id": "te-03-1",
+            "title": "الحاقیه زمانی شماره ۱ (تمدید به جهت هماهنگی با خطوط انتقال خوراک)",
+            "durationDays": 60,
+            "durationMonths": 2,
+            "letterNumber": "۱۴۰۳/آ/۳۱۲/ت",
+            "date": "۱۴۰۳/۰۵/۱۵",
+            "revisedEndDate": "۱۴۰۴/۰۳/۳۱",
+            "reason": "هماهنگی خاموشی‌های برنامه‌ریزی‌شده و تحویل کارگاهی خطوط",
+            "createdAt": "1403-05-15T11:00:00Z"
+          },
+          {
+            "id": "te-03-2",
+            "title": "الحاقیه زمانی شماره ۲ (تمدید ناشی از ترخیص شیرآلات ۱۲۰۰ میلیمتر و اتصال در اورهال ۱۴۰۵)",
+            "durationDays": 425,
+            "durationMonths": 14,
+            "letterNumber": "۱۴۰۴/آ/۴۰۹/ت",
+            "date": "۱۴۰۴/۰۳/۱۰",
+            "revisedEndDate": "۱۴۰۵/۰۵/۳۱",
+            "reason": "انطباق زمان اتصال نهایی کلکتور با برنامه تعمیرات دوره‌ای واحدهای بسپاران",
+            "createdAt": "1404-03-10T10:00:00Z"
+          }
+        ],
+        "linkedProjectId": "proj-bipc-drainage-study-04",
+        "description": "تعویض ۶.۵ کیلومتر خط لوله سایز ۱۲۰۰ میلیمتر کربن استیل به همراه پوشش FBE و حفاظت کاتدی، احداث حوضچه مکش بتنی مسلح مقاوم در برابر سولفات و نصب پمپ‌های سانتریفیوژ دور متغیر.",
+        "financialAmendments": [
+          {
+            "id": "fa-03-1",
+            "title": "الحاقیه افزایش متراژ لوله‌گذاری خط تغذیه آب خنک‌کننده کمکی",
+            "type": "addendum",
+            "amount": 18000000000,
+            "letterNumber": "۱۴۰۳/آ/۵۱۸/ح",
+            "date": "۱۴۰۳/۰۵/۱۲",
+            "description": "افزایش ۸۰۰ متر لوله‌گذاری فولادی ۱۲۰۰ میلیمتر جهت دورزدن سازه ایستگاه برق قدیم بر اساس ماده ۲۹",
+            "createdAt": "1403-05-12T09:00:00Z"
+          },
+          {
+            "id": "fa-03-2",
+            "title": "قیمت جدید شیرآلات هیدرولیکی ضد ضربه قوچ و اکچویتورهای برقی",
+            "type": "new_price",
+            "amount": 6200000000,
+            "letterNumber": "۱۴۰۳/آ/۶۲۵/ق",
+            "date": "۱۴۰۳/۰۷/۰۲",
+            "description": "قیمت جدید ولوهای پروانه‌ای کنترلی کلاس ۶۰۰ با استاندارد NACE بند ج ماده ۲۹",
+            "createdAt": "1403-07-02T14:15:00Z"
+          }
+        ],
+        "annualBudgets": [
+          {
+            "year": "1403",
+            "approved": 70000000000,
+            "allocated": 64000000000
+          },
+          {
+            "year": "1404",
+            "approved": 58000000000,
+            "allocated": 50000000000
+          },
+          {
+            "year": "1405",
+            "approved": 38200000000,
+            "allocated": 32000000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-cw-01",
+            "date": "۱۴۰۳/۰۴/۰۱",
+            "progressPercent": 18,
+            "statusDescription": "ترانشه‌برداری ۲.۵ کیلومتر مسیر لوله‌گذاری و شیب‌بندی بستر؛ ورود اولین پارت لوله‌های اسپیرال عایق‌شده به کارگاه.",
+            "reporterName": "مهندس بیژن کیانی (ناظر مقیم)",
+            "photos": [],
+            "createdAt": "1403-04-01T10:00:00Z"
+          },
+          {
+            "id": "rep-cw-02",
+            "date": "۱۴۰۳/۰۷/۱۰",
+            "progressPercent": 41.5,
+            "statusDescription": "لوله‌گذاری و جوشکاری ۳.۵ کیلومتر خط انتقال به همراه انجام تست رادیوگرافی (RT)؛ قالب‌بندی دیواره بتنی حوضچه پمپاژ جدید.",
+            "reporterName": "مهندس رضا شمس (کارشناس ارشد تاسیسات)",
+            "photos": [],
+            "createdAt": "1403-07-10T15:30:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 23,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 39,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 26,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 47,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 42,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 28,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 50,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 45,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 55,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 49,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 67,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-cooling-water-03-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 52,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          }
+        ],
+        "issues": [
+          {
+            "id": "iss-cw-01",
+            "title": "تاخیر در ورود شیرآلات پروانه‌ای سایز ۱۲۰۰ میلیمتر ضدخورندگی از گمرک منطقه ویژه",
+            "description": "شیرهای کنترلی پروانه‌ای به دلیل تشریفات ارزیابی اسناد گمرکی به مدت ۳ هفته متوقف شده است.",
+            "severity": "critical",
+            "pillar": "contractor",
+            "assignee": "مهندس رضا نادری (مدیر پروژه پیمانکار)",
+            "requiredAction": "اخذ معرفی‌نامه فوری از مدیرعامل پتروشیمی جهت ترخیص با تعهد حقوقی",
+            "dueDate": "۱۴۰۳/۰۸/۱۰",
+            "status": "in_progress",
+            "createdAt": "1403-06-28T09:00:00Z"
+          },
+          {
+            "id": "iss-cw-02",
+            "title": "تداخل لوله‌گذاری با کانال کابل‌های مخابراتی سایت ۴ پتروشیمی",
+            "description": "در آکس ۱۲۰۰ مسیر لوله به کانال بتنی فیبر نوری برخورد کرده و نیازمند انحراف مسیر است.",
+            "severity": "high",
+            "pillar": "supervision",
+            "assignee": "دکتر فرشاد افشار (مشاور آب و محیط‌زیست)",
+            "requiredAction": "طراحی خم کاری مسیر (Cold Bend) با رعایت حداقل شعاع هیدرولیکی",
+            "dueDate": "۱۴۰۳/۰۸/۰۱",
+            "status": "open",
+            "createdAt": "1403-07-05T11:00:00Z"
+          },
+          {
+            "id": "iss-cw-03",
+            "title": "هماهنگی قطع مقطعی آب خنک‌کننده واحد پلیمری بسپاران (Shut-down Window)",
+            "description": "اتصال نهایی قطعه جدید به کلکتور اصلی نیازمند توقف ۳۶ ساعته خط خنک‌کننده است.",
+            "severity": "medium",
+            "pillar": "client_monitoring",
+            "assignee": "مهندس آرش مرادی (کارشناس ارشد برنامه‌ریزی)",
+            "requiredAction": "انطباق زمان اتصال با برنامه تعمیرات دوره‌ای (Overhaul) شرکت بسپاران",
+            "dueDate": "۱۴۰۳/۰۸/۳۰",
+            "status": "in_progress",
+            "createdAt": "1403-07-01T10:00:00Z"
+          }
+        ],
+        "statements": [
+          {
+            "id": "st-cw-01",
+            "statementNo": "صورت‌وضعیت موقت ۱ لوله‌گذاری و تجهیز کارگاه",
+            "startDate": "۱۴۰۳/۰۱/۰۱",
+            "endDate": "۱۴۰۳/۰۳/۳۱",
+            "period": "از ۱۴۰۳/۰۱/۰۱ تا ۱۴۰۳/۰۳/۳۱",
+            "date": "۱۴۰۳/۰۴/۱۵",
+            "periodAmount": 26000000000,
+            "status": "approved",
+            "advanceRecoveryAmount": 2600000000
+          },
+          {
+            "id": "st-cw-02",
+            "statementNo": "صورت‌وضعیت موقت ۲ جوشکاری خطوط و بتن‌ریزی حوضچه",
+            "statementType": "regular",
+            "startDate": "۱۴۰۳/۰۴/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۱",
+            "period": "از ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+            "date": "۱۴۰۳/۰۷/۰۸",
+            "periodAmount": 32000000000,
+            "status": "approved",
+            "advanceRecoveryAmount": 3200000000
+          },
+          {
+            "id": "st-cw-adj-01",
+            "statementNo": "صورت‌وضعیت تعدیل آحادبها لوله‌گذاری فولادی",
+            "statementType": "adjustment",
+            "startDate": "۱۴۰۳/۰۴/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۱",
+            "period": "از ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+            "date": "۱۴۰۳/۰۷/۱۵",
+            "periodAmount": 8500000000,
+            "status": "approved",
+            "notes": "تعدیل ناشی از افزایش نرخ لوله اسپیرال فولادی ۵۶ اینچ و اتصالات",
+            "adjustmentDetails": {
+              "baseQuarter": "دوره مبنای ۱۴۰۲/۰۱/۰۱",
+              "currentQuarter": "دوره تعدیل ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+              "indexField": "خطوط انتقال آب و فاضلاب"
+            }
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-cw-01",
+            "voucherNo": "سند-۱۴۰۳/۰۳۲۰",
+            "date": "۱۴۰۳/۰۲/۲۰",
+            "amount": 20000000000,
+            "subject": "پیش‌پرداخت قرارداد نوسازی خطوط لوله آب خنک‌کننده"
+          },
+          {
+            "id": "pay-cw-02",
+            "voucherNo": "سند-۱۴۰۳/۰۵۸۰",
+            "date": "۱۴۰۳/۰۵/۱۵",
+            "amount": 24000000000,
+            "subject": "تسویه صورت‌وضعیت شماره ۱ دوره بهار ۱۴۰۳",
+            "statementId": "st-cw-01"
+          },
+          {
+            "id": "pay-cw-03",
+            "voucherNo": "سند-۱۴۰۳/۰۸۱۰",
+            "date": "۱۴۰۳/۰۷/۱۸",
+            "amount": 28000000000,
+            "subject": "علی‌الحساب صورت‌وضعیت شماره ۲ دوره تابستان ۱۴۰۳",
+            "statementId": "st-cw-02"
+          }
+        ],
+        "attachments": [
+          {
+            "id": "att-cw-01",
+            "title": "دفترچه مشخصات فنی لوله‌های اسپیرال و مشخصات پوشش داخلی",
+            "category": "technical_spec",
+            "fileName": "Cooling_Water_Specs_BIPC_1403.pdf",
+            "fileSize": "4.8 MB",
+            "uploadDate": "۱۴۰۳/۰۲/۱۵"
+          }
+        ],
+        "createdAt": "1403-02-01T08:00:00Z",
+        "updatedAt": "1403-07-18T10:00:00Z",
+        "risks": [
+          {
+            "id": "rsk-cw-01",
+            "code": "RSK-01",
+            "title": "خوردگی سریع خطوط لوله کربن استیل به علت شوری بالای آب خورموسی",
+            "category": "environmental",
+            "description": "به علت غلظت بالای کلراید و سولفات در آب برگشتی خنک‌کننده، احتمال کاهش عمر مفید خط و نشتی در اتصالات فلنجی وجود دارد.",
+            "rootCause": "تهاجمی بودن فوق‌العاده اتمسفر ساحلی خلیج فارس و کیفیت شیمیایی آب دریا",
+            "impactDescription": "توقف خنک‌سازی راکتورهای پلیمری و خسارت‌های سنگین بر چرخه تولید مجتمع",
+            "probability": 3,
+            "impact": 5,
+            "score": 15,
+            "severityLevel": "critical",
+            "estimatedCostImpact": 35000000000,
+            "emv": 15750000000,
+            "scheduleDelayDays": 20,
+            "strategy": "mitigate",
+            "mitigationPlan": "استفاده از پوشش سه‌لایه پلی‌اتیلن داخلی و حفاظت کاتدی با آندهای فداشونده آلومینیوم-روی تحت نظارت آزمون‌گستر جنوب.",
+            "contingencyPlan": "آماده‌سازی خط بای‌پس اضطراری به موازات مسیر اصلی در زون ۴.",
+            "earlyWarningTrigger": "افت ولتاژ مانیتورینگ پتانسیل حفاظت کاتدی کمتر از منفی ۸۵۰ میلی‌ولت.",
+            "owner": "مهندس رضا شمس (کارشناس ارشد تاسیسات مکانیک)",
+            "dueDate": "۱۴۰۳/۱۰/۱۵",
+            "residualProbability": 1,
+            "residualImpact": 3,
+            "residualScore": 3,
+            "status": "active",
+            "createdAt": "۱۴۰۳/۰۲/۱۵"
+          }
+        ],
+        "media": [
+          {
+            "id": "med-cw-01",
+            "type": "photo",
+            "title": "لوله‌گذاری خطوط لوله ۱۲۰۰ میلیمتر آب خنک‌کننده در ترانشه ساحلی",
+            "date": "۱۴۰۳/۰۶/۱۸",
+            "url": "",
+            "description": "حمل، لوله‌گذاری و جاگذاری لوله‌های کربن استیل عایق‌شده در بستر شنی تثبیت‌شده زون ۴.",
+            "category": "site_progress",
+            "author": "مهندس بیژن کیانی (ناظر آب و انرژی)",
+            "tags": [
+              "خطوط انتقال",
+              "لوله‌گذاری",
+              "آب خنک‌کننده"
+            ],
+            "fileSize": "3.1 MB",
+            "createdAt": "1403-06-18T11:00:00Z"
+          }
+        ],
+        "timeExtensionDays": 485,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 66500000000,
+          "paidTotal": 72000000000
+        },
+        "milestones": [
+          {
+            "id": "ms-cw-1",
+            "title": "تکمیل لوله‌گذاری خط اصلی",
+            "plannedDate": "۱۴۰۴/۰۲/۳۱",
+            "actualDate": "۱۴۰۴/۰۴/۱۵",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "ms-cw-2",
+            "title": "آبگیری و تست حوضچه‌ی پمپاژ",
+            "plannedDate": "۱۴۰۴/۰۶/۳۱",
+            "forecastDate": "۱۴۰۵/۱۰/۱۵",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "guarantees": [
+          {
+            "id": "gr-cw-1",
+            "type": "performance",
+            "referenceNo": "س‌پ/۹۹۸۱۲",
+            "issuer": "بانک سپه",
+            "amount": 7100000000,
+            "issueDate": "۱۴۰۳/۰۳/۰۱",
+            "expiryDate": "۱۴۰۵/۰۸/۰۱",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "gr-cw-2",
+            "type": "advance_payment",
+            "referenceNo": "س‌پ/۹۹۸۴۰",
+            "issuer": "بانک سپه",
+            "amount": 20000000000,
+            "issueDate": "۱۴۰۳/۰۲/۲۰",
+            "expiryDate": "۱۴۰۶/۰۱/۳۱",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "hseIncidents": [
+          {
+            "id": "hse-cw-1",
+            "date": "۱۴۰۵/۰۸/۰۵",
+            "type": "environmental",
+            "title": "نشت آب شور به محوطه‌ی حوضچه",
+            "status": "open",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "hseManHours": 260000
+      },
+      {
+        "id": "proj-bipc-drainage-study-04",
+        "code": "INF-1403-088",
+        "title": "طراحی پایه و مطالعات هیدرولیک شبکه جمع‌آوری، تفکیک و هدایت رواناب‌های صنعتی سایت ۴",
+        "contractNumber": "۱۴۰۳/م/۱۲۳۹",
+        "type": "study",
+        "location": "سایت ۴ پتروشیمی بندر امام و حوزه تخلیه به خور زنگی",
+        "costCenter": "جاری",
+        "budgetCode": "BGT-1403-STD-02",
+        "clientDepartment": "شرکت آب‌نیرو بندر امام (تولید و توزیع یوتیلیتی)",
+        "clientDepartmentId": "cli-01",
+        "responsiblePerson": "مهندس آرش مرادی",
+        "stage": "studies",
+        "contractor": {
+          "name": "شرکت انرژی‌صنعت کارون",
+          "manager": "مهندس صادق امینی",
+          "phone": "۰۶۱-۳۳۳۳۵۴۸۰",
+          "contractNo": "۱۴۰۳/م/۱۲۳۹",
+          "representative": "مهندس بهمن کیانی (سرپرست اجرایی)"
+        },
+        "consultant": {
+          "name": "مهندسین مشاور آب و محیط‌زیست خلیج فارس",
+          "supervisor": "دکتر مونا رادمنش",
+          "phone": "۰۲۱-۸۸۴۳۲۱۹۰"
+        },
+        "supervisionBody": {
+          "name": "دستگاه نظارت کارفرما",
+          "representative": "مهندس داود رستمی"
+        },
+        "contractAmount": 19500000000,
+        "startDate": "۱۴۰۳/۰۴/۰۱",
+        "endDate": "۱۴۰۴/۱۰/۲۸",
+        "linkedProjectId": "proj-bipc-cooling-water-03",
+        "description": "مدل‌سازی هیدرولیکی بارش‌های رگباری دوره‌های برگشت ۵۰ ساله ماهشهر، تفکیک پساب‌های روغنی از آب‌های سطحی، طراحی پیت‌های بتنی سرپوشیده و استانداردهای تخلیه به خوریات.",
+        "annualBudgets": [
+          {
+            "year": "1403",
+            "approved": 19500000000,
+            "allocated": 16000000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-dr-bp-01",
+            "date": "۱۴۰۳/۰۶/۲۰",
+            "progressPercent": 78,
+            "statusDescription": "اتمام تحلیل‌های هیدرولوژیکی حوضه آبریز سایت ۴ و تحویل پیش‌نویس طرح تفکیک رواناب‌های آلوده به هیدروکربن به کارفرما.",
+            "reporterName": "دکتر مونا رادمنش (ناظر ارشد هیدرولوژی)",
+            "photos": [],
+            "createdAt": "1403-06-20T10:00:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 21,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 37,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 24,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 45,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 40,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 26,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 48,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 43,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 53,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 47,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 65,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-drainage-study-04-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 100,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          }
+        ],
+        "issues": [
+          {
+            "id": "iss-dr-bp-01",
+            "title": "نیاز به آمار تکمیلی آزمایشگاهی پساب‌های خروجی از آزمایشگاه مرکزی آب‌نیرو",
+            "description": "جهت طراحی ظرفیت واحد جداکننده نفت از آب (API Separator) نیاز به پروفایل BOD و COD بارندگی‌های فصلی است.",
+            "severity": "low",
+            "pillar": "client_monitoring",
+            "assignee": "مهندس آرش مرادی",
+            "requiredAction": "مکاتبه رسمی با رئیس بهره‌برداری آب‌نیرو و اخذ نتایج نمونه‌گیری فصول گذشته",
+            "dueDate": "۱۴۰۳/۰۷/۱۵",
+            "status": "in_progress",
+            "createdAt": "1403-06-25T12:00:00Z"
+          }
+        ],
+        "statements": [
+          {
+            "id": "st-dr-bp-01",
+            "statementNo": "صورت‌وضعیت حق‌الزحمه فاز ۱ شناخت و تحلیل هیدرولوژی",
+            "startDate": "۱۴۰۳/۰۱/۰۱",
+            "endDate": "۱۴۰۳/۰۳/۳۱",
+            "period": "از ۱۴۰۳/۰۱/۰۱ تا ۱۴۰۳/۰۳/۳۱",
+            "date": "۱۴۰۳/۰۴/۱۰",
+            "periodAmount": 7500000000,
+            "status": "approved"
+          },
+          {
+            "id": "st-dr-bp-02",
+            "statementNo": "صورت‌وضعیت حق‌الزحمه فاز ۲ مدل‌سازی ریاضی شبکه",
+            "startDate": "۱۴۰۳/۰۴/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۱",
+            "period": "از ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+            "date": "۱۴۰۳/۰۷/۰۱",
+            "periodAmount": 8200000000,
+            "status": "approved"
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-dr-bp-01",
+            "voucherNo": "سند-۱۴۰۳/۰۲۸۵",
+            "date": "۱۴۰۳/۰۲/۱۵",
+            "amount": 4000000000,
+            "subject": "پیش‌پرداخت قرارداد مطالعات هیدرولیک"
+          },
+          {
+            "id": "pay-dr-bp-02",
+            "voucherNo": "سند-۱۴۰۳/۰۵۱۰",
+            "date": "۱۴۰۳/۰۵/۰۲",
+            "amount": 6500000000,
+            "subject": "تسویه صورت‌وضعیت مرحله اول",
+            "statementId": "st-dr-bp-01"
+          },
+          {
+            "id": "pay-dr-bp-03",
+            "voucherNo": "سند-۱۴۰۳/۰۷۹۲",
+            "date": "۱۴۰۳/۰۷/۱۵",
+            "amount": 7000000000,
+            "subject": "پرداخت صورت‌وضعیت مرحله دوم فاز مدل‌سازی",
+            "statementId": "st-dr-bp-02"
+          }
+        ],
+        "attachments": [
+          {
+            "id": "att-dr-bp-01",
+            "title": "گزارش مدل هیدرولیک سیلاب و مدیریت رواناب سایت پتروشیمی",
+            "category": "technical_spec",
+            "fileName": "Hydrology_Report_BIPC_Site4.pdf",
+            "fileSize": "14.2 MB",
+            "uploadDate": "۱۴۰۳/۰۶/۱۵"
+          }
+        ],
+        "createdAt": "1403-01-15T08:00:00Z",
+        "updatedAt": "1403-07-15T10:00:00Z",
+        "risks": [
+          {
+            "id": "rsk-dr-01",
+            "code": "RSK-01",
+            "title": "طغیان آب خوریات حین مدهای نجومی همزمان با بارندگی‌های رگباری (Storm Surge)",
+            "category": "environmental",
+            "description": "همزمانی مد نجومی خور زنگی با بارندگی‌های بیش از ۵۰ میلیمتری پاییزی ممکن است کانال‌های اصلی تخلیه را پس بزند.",
+            "rootCause": "اختلاف ارتفاع اندک سایت پتروشیمی با تراز بالاترین آب مد دریا (HAT)",
+            "impactDescription": "آبگرفتگی ترانسفورماتورها و اتاق‌های کنترل سایت ۴",
+            "probability": 3,
+            "impact": 4,
+            "score": 12,
+            "severityLevel": "high",
+            "estimatedCostImpact": 12000000000,
+            "emv": 5400000000,
+            "scheduleDelayDays": 15,
+            "strategy": "mitigate",
+            "mitigationPlan": "طراحی دریچه‌های یکطرفه جزر و مدی (Tideflex) در دهانه خروجی به خور و تعبیه ایستگاه پمپاژ تخلیه اضطراری در مدل مشاور.",
+            "contingencyPlan": "استقرار پمپ‌های خودمکش دیزلی سیار با ظرفیت ۲۰۰۰ مترمکعب در ساعت.",
+            "earlyWarningTrigger": "پیش‌بینی هواشناسی هوانوردی ماهشهر در خصوص بارش‌های حاره‌ای فصلی.",
+            "owner": "مهندس آرش مرادی (کنترل پروژه و برنامه‌ریزی)",
+            "dueDate": "۱۴۰۳/۰۸/۳۰",
+            "residualProbability": 1,
+            "residualImpact": 2,
+            "residualScore": 2,
+            "status": "active",
+            "createdAt": "۱۴۰۳/۰۲/۲۰"
+          }
+        ],
+        "media": [],
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 15700000000,
+          "paidTotal": 17500000000
+        },
+        "milestones": [
+          {
+            "id": "ms-dr-1",
+            "title": "تحویل گزارش مرحله‌ی دوم (طراحی پایه)",
+            "plannedDate": "۱۴۰۵/۰۹/۱۸",
+            "forecastDate": "۱۴۰۵/۱۰/۰۵",
+            "isContractual": false,
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "stakeholderRegister": [
+          {
+            "id": "stk-dr-1",
+            "name": "سازمان منطقه ویژه اقتصادی پتروشیمی",
+            "role": "client",
+            "classification": "internal",
+            "power": "high",
+            "interest": "high",
+            "quadrant": "manage_closely",
+            "currentEngagement": "resistant",
+            "desiredEngagement": "supportive",
+            "keyRequirements": "تحویل به‌موقع و بدون اختلال در بهره‌برداری واحدها",
+            "impactOnProject": "تأیید مجوزهای کار و پذیرش نهایی",
+            "engagementStrategy": "ارائه‌ی گزارش اثر زیست‌محیطی و جلسه‌ی مشترک فنی",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ]
+      },
+      {
+        "id": "proj-bipc-pier-jetty-05",
+        "code": "INF-1403-033",
+        "title": "تعمیرات اساسی، بهسازی ژاکتینگ بتنی شمع‌ها و حفاظت کاتدی اسکله صادراتی شماره ۴ BIPC",
+        "contractNumber": "۱۴۰۳/د/۸۱۷",
+        "type": "civil",
+        "location": "بندر امام خمینی - خور موسی - اسکله صادرات محصولات مایع شماره ۴",
+        "costCenter": "پروژه‌های سرمایه‌ای",
+        "budgetCode": "BGT-1405-MAR-01",
+        "clientDepartment": "مدیریت بازرگانی، تدارکات کالا و انبارها",
+        "clientDepartmentId": "cli-08",
+        "responsiblePerson": "مهندس سارا شریفی",
+        "stage": "contract",
+        "contractor": {
+          "name": "شرکت عمران و ژئوتکنیک ساحل نیلگون",
+          "manager": "مهندس محمدرضا داوودی",
+          "phone": "۰۶۱-۵۲۳۴۱۱۹۰",
+          "contractNo": "۱۴۰۳/د/۸۱۷",
+          "representative": "مهندس علی پناهی (سرپرست کارگاه)"
+        },
+        "consultant": {
+          "name": "مهندسین مشاور بنادر و سواحل دریاگستر پارس",
+          "supervisor": "دکتر بهروز دریایی",
+          "phone": "۰۶۱-۵۲۳۳۸۹۰۰"
+        },
+        "supervisionBody": {
+          "name": "دستگاه نظارت سازه‌های دریایی",
+          "representative": "مهندس فرهاد قنبری"
+        },
+        "contractAmount": 98000000000,
+        "startDate": "۱۴۰۳/۰۵/۰۱",
+        "initialEndDate": "۱۴۰۴/۰۵/۱۵",
+        "endDate": "۱۴۰۵/۱۱/۲۸",
+        "initialDurationMonths": 14,
+        "initialDurationDays": 425,
+        "timeExtensions": [
+          {
+            "id": "te-05-1",
+            "title": "الحاقیه زمانی شماره ۱ (تمدید به جهت شرایط جوی دریا و ترافیک کشتی‌ها)",
+            "durationDays": 45,
+            "durationMonths": 1.5,
+            "letterNumber": "۱۴۰۳/د/۴۰۴/ت",
+            "date": "۱۴۰۳/۰۶/۱۰",
+            "revisedEndDate": "۱۴۰۴/۰۶/۳۰",
+            "reason": "توقف عملیات بارج حین پهلوگیری کشتی‌های گازبر مایع",
+            "createdAt": "1403-06-10T09:30:00Z"
+          },
+          {
+            "id": "te-pr-test-1",
+            "title": "الحاقیه زمانی شماره ۱ (داده‌ی تستی)",
+            "durationDays": 360,
+            "durationMonths": 12,
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "revisedEndDate": "۱۴۰۵/۱۱/۲۸",
+            "reason": "تأخیر در تحویل محوطه‌ی کار دریایی",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "description": "تعمیرات سازه‌ای عرشه بتنی اسکله، اجرای ژاکت بتنی شمع‌های دریایی خور خورموسی در محدوده تراز جزر و مدی (Splash Zone)، تعویض فندرهای الاستومری و نصب آندهای فداشونده حفاظت کاتدی.",
+        "annualBudgets": [
+          {
+            "year": "1403",
+            "approved": 35000000000,
+            "allocated": 30000000000
+          },
+          {
+            "year": "1404",
+            "approved": 38000000000,
+            "allocated": 34000000000
+          },
+          {
+            "year": "1405",
+            "approved": 25000000000,
+            "allocated": 20000000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-pr-bp-01",
+            "date": "۱۴۰۳/۰۶/۲۰",
+            "progressPercent": 12,
+            "statusDescription": "استقرار بارج کارگاهی در کنار اسکله ۴ و آغاز سندبلاست سطوح شمع‌های فولادی مدفون در آب با واترجت تحت نظارت مهندس قنبری.",
+            "reporterName": "مهندس فرهاد قنبری (ناظر مقیم سازه‌های دریایی)",
+            "photos": [],
+            "createdAt": "1403-06-20T10:00:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 19,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 35,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 31,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 43,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 38,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 33,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 46,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 41,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 60,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 45,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 63,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-pier-jetty-05-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 57,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-pr-test-1405-09",
+            "date": "۱۴۰۵/۰۹/۰۵",
+            "progressPercent": 62,
+            "statusDescription": "گزارش آزمایشی: ژاکتینگ شمع‌های ردیف ۱ تا ۴ تکمیل، حفاظت کاتدی در حال اجرا (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "issues": [
+          {
+            "id": "iss-pr-bp-01",
+            "title": "تداخل زمان‌بندی پهلوگیری کشتی‌های گازبر مایع با استقرار بارج کارگاه",
+            "description": "پیمانکار حین لودینگ کشتی‌ها به دلایل ایمنی ناچار به جابجایی بارج به حوضچه آرامش است.",
+            "severity": "high",
+            "pillar": "supervision",
+            "assignee": "مهندس فرهاد قنبری (ناظر سازه‌های دریایی)",
+            "requiredAction": "هماهنگی برنامه هفتگی ورود نفتکش‌ها با اداره امور دریایی و بنادر",
+            "dueDate": "۱۴۰۳/۰۸/۰۵",
+            "status": "open",
+            "createdAt": "1403-06-28T14:00:00Z"
+          }
+        ],
+        "statements": [
+          {
+            "id": "st-pr-bp-01",
+            "statementNo": "صورت‌وضعیت پیش‌پرداخت و تجهیز کارگاه دریایی",
+            "startDate": "۱۴۰۳/۰۵/۰۱",
+            "endDate": "۱۴۰۳/۰۵/۳۱",
+            "period": "از ۱۴۰۳/۰۵/۰۱ تا ۱۴۰۳/۰۵/۳۱",
+            "date": "۱۴۰۳/۰۶/۰۵",
+            "periodAmount": 19600000000,
+            "status": "approved"
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-pr-bp-01",
+            "voucherNo": "سند-۱۴۰۳/۰۵۴۰",
+            "date": "۱۴۰۳/۰۶/۱۵",
+            "amount": 19600000000,
+            "subject": "پیش‌پرداخت قرارداد تعمیرات و بهسازی اسکله ۴"
+          }
+        ],
+        "attachments": [],
+        "createdAt": "1403-05-01T08:00:00Z",
+        "updatedAt": "1403-06-20T10:00:00Z",
+        "risks": [
+          {
+            "id": "rsk-pier-01",
+            "code": "RSK-01",
+            "title": "تداخل عملیات پهلوگیری کشتی‌های گازبر و نفتکش‌ها با کارگاه دریایی بارج",
+            "category": "stakeholders",
+            "description": "ورود تانکرهای صادراتی به اسکله ۴ نیازمند توقف عملیات داربست‌بندی شمع‌های زیر اسکله و جابجایی بارج پیمانکار است.",
+            "rootCause": "اولویت ترانزیت و صادرات محصولات پتروشیمی بر فعالیت‌های عمرانی",
+            "impactDescription": "افت راندمان کاری شیفت‌های روزانه و تاخیر زمانی پیمانکار",
+            "probability": 4,
+            "impact": 3,
+            "score": 12,
+            "severityLevel": "high",
+            "estimatedCostImpact": 8000000000,
+            "emv": 5200000000,
+            "scheduleDelayDays": 25,
+            "strategy": "mitigate",
+            "mitigationPlan": "هماهنگی روزانه با امور بنادر و دریایی BIPC جهت دریافت برنامه ورود و خروج کشتی‌ها ۴۸ ساعت قبل و برنامه‌ریزی عملیات در فواصل خروج.",
+            "contingencyPlan": "فعال‌سازی شیفت شب در روزهای فاقد عملیات لودینگ با نورافکن‌های ضدجرقه و تجهیزات غواصی ایمن.",
+            "earlyWarningTrigger": "اعلامیه ورود کشتی (Notice of Readiness) از پایانه صادراتی خورموسی.",
+            "owner": "مهندس سارا شریفی (کارشناس ارشد قراردادها)",
+            "dueDate": "۱۴۰۳/۰۹/۲۰",
+            "residualProbability": 2,
+            "residualImpact": 2,
+            "residualScore": 4,
+            "status": "active",
+            "createdAt": "۱۴۰۳/۰۵/۱۰"
+          }
+        ],
+        "media": [
+          {
+            "id": "med-pr-01",
+            "type": "photo",
+            "title": "استقرار بارج کارگاهی در کنار شمع‌های دریایی اسکله صادراتی ۴",
+            "date": "۱۴۰۳/۰۶/۲۰",
+            "url": "",
+            "description": "سندبلاست سطوح شمع‌های فولادی در پهنه جزر و مدی با تجهیزات واترجت فشار قوی قبل از بتن‌ریزی ژاکت.",
+            "category": "technical",
+            "author": "مهندس علی پناهی (سرپرست کارگاه پیمانکار)",
+            "tags": [
+              "اسکله صادراتی",
+              "سازه دریایی",
+              "ژاکتینگ شمع"
+            ],
+            "fileSize": "4.2 MB",
+            "createdAt": "1403-06-20T10:00:00Z"
+          }
+        ],
+        "timeExtensionDays": 405,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 19600000000,
+          "paidTotal": 19600000000
+        },
+        "milestones": [
+          {
+            "id": "ms-pr-1",
+            "title": "تکمیل ژاکتینگ شمع‌های ردیف ۱ تا ۴",
+            "plannedDate": "۱۴۰۵/۰۳/۳۱",
+            "actualDate": "۱۴۰۵/۰۸/۲۰",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          },
+          {
+            "id": "ms-pr-2",
+            "title": "راه‌اندازی سیستم حفاظت کاتدی",
+            "plannedDate": "۱۴۰۵/۰۹/۲۰",
+            "forecastDate": "۱۴۰۵/۱۱/۱۰",
+            "isContractual": true,
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "baselineCurve": [
+          {
+            "id": "bc-pr-1",
+            "date": "۱۴۰۳/۱۲/۲۹",
+            "plannedPercent": 10
+          },
+          {
+            "id": "bc-pr-2",
+            "date": "۱۴۰۴/۰۶/۳۱",
+            "plannedPercent": 35
+          },
+          {
+            "id": "bc-pr-3",
+            "date": "۱۴۰۴/۱۲/۲۹",
+            "plannedPercent": 60
+          },
+          {
+            "id": "bc-pr-4",
+            "date": "۱۴۰۵/۰۶/۳۱",
+            "plannedPercent": 80
+          },
+          {
+            "id": "bc-pr-5",
+            "date": "۱۴۰۵/۱۱/۲۸",
+            "plannedPercent": 100
+          }
+        ],
+        "guarantees": [
+          {
+            "id": "gr-pr-1",
+            "type": "insurance_car",
+            "referenceNo": "CAR-1404-1190",
+            "issuer": "بیمه آسیا",
+            "amount": 98000000000,
+            "issueDate": "۱۴۰۴/۰۵/۰۱",
+            "expiryDate": "۱۴۰۶/۰۱/۳۱",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ]
+      },
+      {
+        "id": "proj-bipc-firestation-06",
+        "code": "INF-1403-052",
+        "title": "احداث ایستگاه آتش‌نشانی شماره ۳ و مخزن بتنی ۵۰۰۰ مترمکعبی اطفای حریق واحدهای الفین",
+        "contractNumber": "۱۴۰۳/ص/۱۱۰۴",
+        "type": "civil",
+        "location": "سایت ۲ پتروشیمی بندر امام - مجاورت واحدهای الفین و پلیمری",
+        "costCenter": "پروژه‌های سرمایه‌ای",
+        "budgetCode": "BGT-1403-CIV-01",
+        "clientDepartment": "مدیریت ایمنی، بهداشت، محیط‌زیست و پدافند غیرعامل (HSE)",
+        "clientDepartmentId": "cli-04",
+        "responsiblePerson": "مهندس نوید ایزدی",
+        "stage": "execution",
+        "contractor": {
+          "name": "شرکت توسعه ابنیه و تأسیسات البرز ماهشهر",
+          "manager": "مهندس حمیدرضا گودرزی",
+          "phone": "۰۶۱-۵۲۲۲۹۰۰۸",
+          "contractNo": "۱۴۰۳/ص/۱۱۰۴",
+          "representative": "مهندس حامد باقری (مدیر کارگاه)"
+        },
+        "consultant": {
+          "name": "شرکت مهندسین مشاور انرژی و فرآیند نوین کارون",
+          "supervisor": "دکتر علیرضا کاظمی",
+          "phone": "۰۶۱-۳۳۳۸۴۵۱۰"
+        },
+        "supervisionBody": {
+          "name": "واحد تأسیسات الکتریکال و ابزار دقیق",
+          "representative": "مهندس کامران صادقی"
+        },
+        "contractAmount": 115000000000,
+        "startDate": "۱۴۰۳/۰۶/۰۱",
+        "initialEndDate": "۱۴۰۴/۰۲/۲۸",
+        "endDate": "۱۴۰۴/۱۲/۲۸",
+        "description": "احداث آشیانه ماشین‌آلات آتش‌نشانی سنگین، اتاق فرماندهی بحران پدافند غیرعامل، مخزن بتنی نیمه‌مدفون ۵۰۰۰ مترمکعبی اطفای حریق با دیواره‌های مسلح و ایستگاه پمپاژ با ظرفیت ۱۰۰۰ مترمکعب در ساعت.",
+        "annualBudgets": [
+          {
+            "year": "1403",
+            "approved": 45000000000,
+            "allocated": 40000000000
+          },
+          {
+            "year": "1404",
+            "approved": 42000000000,
+            "allocated": 38000000000
+          },
+          {
+            "year": "1405",
+            "approved": 28000000000,
+            "allocated": 24000000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-fs-bp-01",
+            "date": "۱۴۰۳/۰۷/۰۱",
+            "progressPercent": 36,
+            "statusDescription": "اتمام بتن‌ریزی فونداسیون رادیه مخزن ۵۰۰۰ مترمکعبی و اجرای ستون‌های بتنی آشیانه آتش‌نشانی.",
+            "reporterName": "مهندس نوید ایزدی (سرپرست ایمنی و بهداشت امور زیربنایی)",
+            "photos": [],
+            "createdAt": "1403-07-01T09:00:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 26,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 33,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 29,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 50,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 36,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 31,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 53,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 39,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 58,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 52,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 61,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-firestation-06-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 55,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          }
+        ],
+        "issues": [
+          {
+            "id": "iss-fs-bp-01",
+            "title": "نیاز به هماهنگی ترانزیت میکسرهای بتن‌ریزی شبانه از گیت اصلی حراست مجتمع",
+            "description": "عملیات بتن‌ریزی یکپارچه دال کف نیازمند تردد مداوم ۴۵ دستگاه میکسر در ساعات منع تردد شبانه است.",
+            "severity": "medium",
+            "pillar": "client_monitoring",
+            "assignee": "مهندس نوید ایزدی",
+            "requiredAction": "اخذ مجوز تردد شبانه ویژه از حراست ارشد پتروشیمی بندر امام",
+            "dueDate": "۱۴۰۳/۰۷/۱۵",
+            "status": "resolved",
+            "resolutionNote": "لیست رانندگان و میکسرهای بتن تایید و مسیر ویژه ترانزیتی از گیت ۳ تعیین شد.",
+            "resolvedDate": "۱۴۰۳/۰۷/۱۴",
+            "createdAt": "1403-07-05T08:00:00Z"
+          }
+        ],
+        "statements": [
+          {
+            "id": "st-fs-bp-01",
+            "statementNo": "صورت‌وضعیت موقت ۱ گودبرداری و اجرای رادیه مخزن",
+            "statementType": "regular",
+            "startDate": "۱۴۰۳/۰۴/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۱",
+            "period": "از ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+            "date": "۱۴۰۳/۰۷/۰۵",
+            "periodAmount": 28000000000,
+            "status": "approved"
+          },
+          {
+            "id": "st-fs-adj-01",
+            "statementNo": "صورت‌وضعیت تعدیل مقطعی رادیه و ورق‌های مخزن",
+            "statementType": "adjustment",
+            "startDate": "۱۴۰۳/۰۴/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۱",
+            "period": "از ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+            "date": "۱۴۰۳/۰۷/۱۸",
+            "periodAmount": 6200000000,
+            "status": "approved",
+            "notes": "تعدیل فصل آهن‌آلات و میلگرد بر اساس بخشنامه سازمان برنامه",
+            "adjustmentDetails": {
+              "baseQuarter": "دوره مبنای ۱۴۰۲/۰۷/۰۱",
+              "currentQuarter": "دوره تعدیل ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۱",
+              "indexField": "ابنیه و مخازن فلزی"
+            }
+          },
+          {
+            "id": "st-fs-bp-02-test",
+            "statementNo": "صورت‌وضعیت موقت ۲ اجرای دیوارهای مخزن (داده‌ی تستی)",
+            "statementType": "regular",
+            "period": "از ۱۴۰۵/۰۵/۰۱ تا ۱۴۰۵/۰۷/۳۰",
+            "startDate": "۱۴۰۵/۰۵/۰۱",
+            "endDate": "۱۴۰۵/۰۷/۳۰",
+            "date": "۱۴۰۵/۰۸/۰۱",
+            "periodAmount": 21000000000,
+            "status": "under_review"
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-fs-bp-01",
+            "voucherNo": "سند-۱۴۰۳/۰۶۷۰",
+            "date": "۱۴۰۳/۰۷/۱۵",
+            "amount": 25000000000,
+            "subject": "پرداخت صورت‌وضعیت شماره ۱ مخزن و ایستگاه آتش‌نشانی",
+            "statementId": "st-fs-bp-01"
+          }
+        ],
+        "attachments": [],
+        "createdAt": "1403-03-01T08:00:00Z",
+        "updatedAt": "1403-07-15T11:00:00Z",
+        "risks": [
+          {
+            "id": "rsk-fs-01",
+            "code": "RSK-01",
+            "title": "نشست نامتقارن دیواره مخزن بتنی ۵۰۰۰ مترمکعبی حین تست هیدرو استاتیک",
+            "category": "technical",
+            "description": "تحمل بار ۵۰۰۰ تن آب در خاک ساحلی ضعیف ممکن است سبب چرخش فونداسیون رادیه یا ترک‌خوردگی مویی دیواره بتنی گردد.",
+            "rootCause": "تغییرات مقاومت برشی لایه‌های زیرین خاک ناشی از نوسان جزر و مد آب دریا",
+            "impactDescription": "نشت آب و تخریب آب‌بندی پلیمری و لزوم تزریق ملات سیمانی جبرانی",
+            "probability": 2,
+            "impact": 5,
+            "score": 10,
+            "severityLevel": "high",
+            "estimatedCostImpact": 14000000000,
+            "emv": 3500000000,
+            "scheduleDelayDays": 35,
+            "strategy": "mitigate",
+            "mitigationPlan": "آبگیری مرحله‌ای در ۴ گام ۲۵ درصدی با فاصله ۷۲ ساعت و نصب شاخص‌های نشست‌سنج ژئودتیک با قرائت هر ۴ ساعت توسط مهندسین مشاور.",
+            "contingencyPlan": "آماده‌باش پمپ‌های تخلیه سریع به حوضچه پساب و اجرای میکروپایل‌های تحکیمی در گوشه‌های مخزن.",
+            "earlyWarningTrigger": "قرائت نشست دیفرانسیلی بیش از ۵ میلیمتر بین پایه‌های مجاور.",
+            "owner": "مهندس نوید ایزدی (سرپرست ایمنی و بهداشت امور زیربنایی)",
+            "dueDate": "۱۴۰۳/۱۱/۰۱",
+            "residualProbability": 1,
+            "residualImpact": 3,
+            "residualScore": 3,
+            "status": "active",
+            "createdAt": "۱۴۰۳/۰۳/۱۵"
+          }
+        ],
+        "media": [
+          {
+            "id": "med-fs-01",
+            "type": "photo",
+            "title": "بتن‌ریزی یکپارچه دال کف مخزن ۵۰۰۰ مترمکعبی اطفای حریق",
+            "date": "۱۴۰۳/۰۷/۰۱",
+            "url": "",
+            "description": "اجرای ۱۲۰۰ مترمکعب بتن مسلح با عیار ۴۲۰ و افزودنی میکروسیلیس با سه دستگاه پمپ دکل متوالی.",
+            "category": "technical",
+            "author": "مهندس نوید ایزدی (سرپرست ایمنی امور زیربنایی)",
+            "tags": [
+              "مخزن بتنی",
+              "آتش‌نشانی",
+              "بتن‌ریزی حجیم"
+            ],
+            "fileSize": "3.8 MB",
+            "createdAt": "1403-07-01T09:00:00Z"
+          }
+        ],
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 34200000000,
+          "paidTotal": 25000000000
+        },
+        "guarantees": [
+          {
+            "id": "gr-fs-1",
+            "type": "performance",
+            "referenceNo": "ص‌ن/۷۷۲۱۰",
+            "issuer": "بانک صادرات",
+            "amount": 5750000000,
+            "issueDate": "۱۴۰۳/۰۵/۲۰",
+            "expiryDate": "۱۴۰۶/۰۶/۳۰",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "ncrs": [
+          {
+            "id": "ncr-fs-1",
+            "ncrNo": "NCR-FS-003",
+            "title": "ترک‌های مویی در بتن کف مخزن",
+            "date": "۱۴۰۵/۰۷/۲۰",
+            "severity": "minor",
+            "raisedBy": "دستگاه نظارت",
+            "status": "open",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ],
+        "hseManHours": 180000
+      },
+      {
+        "id": "proj-bipc-warehouse-07",
+        "code": "INF-1402-098",
+        "title": "بهسازی محوطه بارگیری و احداث سوله مکانیزه انبارش محصولات پلیمری بسپاران",
+        "contractNumber": "۱۴۰۲/پ/۶۳۴۰",
+        "type": "civil",
+        "location": "سایت ۲ پتروشیمی بندر امام - انبار مرکزی بسته‌بندی گرانول PE و PP",
+        "costCenter": "پروژه‌های سرمایه‌ای",
+        "budgetCode": "BGT-1403-CIV-01",
+        "clientDepartment": "شرکت بسپاران بندر امام (واحدهای پلیمری و الفین)",
+        "clientDepartmentId": "cli-02",
+        "responsiblePerson": "سرکار خانم فاطمه مختاری",
+        "stage": "provisional_handover",
+        "contractor": {
+          "name": "شرکت مهندسی و ساختمانی جنوب سدید",
+          "manager": "مهندس احمد کریمی",
+          "phone": "۰۲۱-۸۸۷۶۴۵۲۰",
+          "contractNo": "۱۴۰۲/پ/۶۳۴۰",
+          "representative": "مهندس وحید سعادتی (سرپرست کارگاه)"
+        },
+        "consultant": {
+          "name": "مهندسین مشاور سازه‌پردازان پترو",
+          "supervisor": "دکتر محسن یوسفی",
+          "phone": "۰۲۱-۲۲۶۵۴۱۸۰"
+        },
+        "supervisionBody": {
+          "name": "اداره نظارت بر پروژه‌های عمرانی کارفرما",
+          "representative": "مهندس مریم حسینی"
+        },
+        "contractAmount": 88000000000,
+        "startDate": "۱۴۰۳/۰۱/۰۱",
+        "endDate": "۱۴۰۵/۰۱/۲۸",
+        "description": "احداث سوله صنعتی دهانه ۳۶ متر با سقف قوسی به مساحت ۴۸۰۰ مترمربع، کفسازی بتنی سخت ضدسایش (Hardener) ویژه تردد لیفتراک، سیستم اطفای حریق اسپرینکلر و رمپ‌های بارگیری هیدرولیکی.",
+        "annualBudgets": [
+          {
+            "year": "1402",
+            "approved": 45000000000,
+            "allocated": 45000000000
+          },
+          {
+            "year": "1403",
+            "approved": 43000000000,
+            "allocated": 43000000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-wh-bp-01",
+            "date": "۱۴۰۳/۰۶/۲۵",
+            "progressPercent": 96,
+            "statusDescription": "اتمام کفسازی اپوکسی و آزمایش‌های هیدرولیکی سیستم اطفای حریق؛ تهیه صورتجلسه تحویل موقت کارگاه به شرکت بسپاران.",
+            "reporterName": "مهندس مریم حسینی (مدیر پروژه دستگاه نظارت)",
+            "photos": [],
+            "createdAt": "1403-06-25T14:00:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 24,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 31,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 27,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 48,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 34,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 29,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 51,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 37,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 56,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 50,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 59,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-warehouse-07-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 53,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          }
+        ],
+        "issues": [],
+        "statements": [
+          {
+            "id": "st-wh-bp-01",
+            "statementNo": "صورت‌وضعیت ماقبل قطعی سوله انبار پلیمری",
+            "startDate": "۱۴۰۳/۰۴/۰۱",
+            "endDate": "۱۴۰۳/۰۶/۳۰",
+            "period": "از ۱۴۰۳/۰۴/۰۱ تا ۱۴۰۳/۰۶/۳۰",
+            "date": "۱۴۰۳/۰۶/۲۸",
+            "periodAmount": 84000000000,
+            "status": "approved"
+          }
+        ],
+        "payments": [
+          {
+            "id": "pay-wh-bp-01",
+            "voucherNo": "سند-۱۴۰۳/۰۶۹۰",
+            "date": "۱۴۰۳/۰۷/۰۱",
+            "amount": 80000000000,
+            "subject": "پرداخت صورت‌وضعیت ماقبل قطعی سوله انبار"
+          }
+        ],
+        "attachments": [],
+        "createdAt": "1402-03-01T08:00:00Z",
+        "updatedAt": "1403-07-01T10:00:00Z",
+        "risks": [
+          {
+            "id": "rsk-wh-01",
+            "code": "RSK-01",
+            "title": "سایش و ترک‌خوردگی موضعی کفسازی بتنی سخت حین بارگذاری سنگین پالت‌های پلی‌پروپیلن",
+            "category": "technical",
+            "description": "تردد مداوم لیفتراک‌های ۳.۵ تنی ممکن است درزهای انبساط را دچار لب‌پریدگی یا شکست موضعی کند.",
+            "rootCause": "بار تکرارشونده چرخ‌های توپر لیفتراک بر روی درزهای انقباضی کفسازی",
+            "impactDescription": "نیاز به ترمیم درزها با ماستیک پلی‌یورتان و ایجاد وقفه در تحویل موقت",
+            "probability": 2,
+            "impact": 3,
+            "score": 6,
+            "severityLevel": "medium",
+            "estimatedCostImpact": 3000000000,
+            "emv": 750000000,
+            "scheduleDelayDays": 10,
+            "strategy": "mitigate",
+            "mitigationPlan": "اجرای داول‌بارهای فولادی با غلاف پلاستیکی در درزهای اجرایی و اجرای پودر سخت‌کننده سطحی (Hardener) با عیار استاندارد.",
+            "contingencyPlan": "ترمیم سریع با ملات اپوکسی تیکسوتروپ سه جزئی مورد تایید دستگاه نظارت.",
+            "earlyWarningTrigger": "مشاهده گرد بتن در مجاورت درزهای کنترل تردد.",
+            "owner": "سرکار خانم فاطمه مختاری (کارشناس اعتبارات و مالی)",
+            "dueDate": "۱۴۰۳/۰۶/۲۰",
+            "residualProbability": 1,
+            "residualImpact": 1,
+            "residualScore": 1,
+            "status": "closed",
+            "createdAt": "۱۴۰۲/۰۵/۰۱"
+          }
+        ],
+        "media": [],
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 84000000000,
+          "paidTotal": 80000000000
+        },
+        "guarantees": [
+          {
+            "id": "gr-wh-1",
+            "type": "retention",
+            "referenceNo": "م‌ل/۳۰۱۲۴",
+            "issuer": "بانک ملی",
+            "amount": 4400000000,
+            "issueDate": "۱۴۰۴/۰۱/۲۸",
+            "expiryDate": "۱۴۰۵/۰۹/۱۸",
+            "status": "active",
+            "createdAt": "2026-12-01T08:00:00Z"
+          }
+        ]
+      },
+      {
+        "id": "proj-bipc-corrosion-chem-08",
+        "code": "INF-1403-067",
+        "title": "مقاوم‌سازی حوضچه‌های خنثی‌سازی اسید و اجرای پوشش‌های کامپوزیت ضدخوردگی واحد کلرآلکالی کیمیا",
+        "contractNumber": "۱۴۰۳/ک/۲۱۴",
+        "type": "civil",
+        "location": "سایت ۱ پتروشیمی بندر امام - حوضچه‌های اسید واحد کلرآلکالی و وینیل کلراید",
+        "costCenter": "جاری",
+        "budgetCode": "BGT-1405-STD-01",
+        "clientDepartment": "شرکت کیمیا بندر امام (واحدهای کلرآلکالی، MTBE و وینیل کلراید)",
+        "clientDepartmentId": "cli-06",
+        "responsiblePerson": "مهندس احسان بهمنی",
+        "stage": "tender",
+        "contractor": {
+          "name": "شرکت فنی مهندسی پیشگامان پایپینگ آریا",
+          "manager": "مهندس نادر شجاعی",
+          "phone": "۰۲۱-۸۸۲۲۳۳۴۰",
+          "contractNo": "۱۴۰۳/ک/۲۱۴",
+          "representative": "مهندس کوروش صادقی (مدیر پروژه کارگاه)"
+        },
+        "consultant": {
+          "name": "مهندسین مشاور سازه‌پردازان پترو",
+          "supervisor": "مهندس الهام زمانی",
+          "phone": "۰۲۱-۲۲۶۵۴۱۸۰"
+        },
+        "supervisionBody": {
+          "name": "شرکت بازرسی فنی و کنترل کیفیت آزمون‌گستر جنوب",
+          "representative": "مهندس پژمان ناصری"
+        },
+        "contractAmount": 76000000000,
+        "startDate": "۱۴۰۳/۰۲/۰۱",
+        "initialEndDate": "۱۴۰۴/۰۵/۳۱",
+        "endDate": "۱۴۰۵/۰۲/۲۸",
+        "description": "تخریب بتن‌های تخریب‌شده شیمیایی با واترجت فشار قوی ۲۰۰۰ بار، تزریق گروت ضداسید وینیل‌استر، اجرای لاینینگ کامپوزیتی چندلایه FRP مقاوم در برابر اسید کلریدریک ۳۳٪ و گاز کلر مرطوب.",
+        "annualBudgets": [
+          {
+            "year": "1403",
+            "approved": 24000000000,
+            "allocated": 20000000000
+          },
+          {
+            "year": "1404",
+            "approved": 28000000000,
+            "allocated": 25000000000
+          },
+          {
+            "year": "1405",
+            "approved": 24000000000,
+            "allocated": 20000000000
+          }
+        ],
+        "reports": [
+          {
+            "id": "rep-chem-01",
+            "date": "۱۴۰۳/۰۷/۲۰",
+            "progressPercent": 5,
+            "statusDescription": "ارزیابی پیشنهادات فنی و مالی مناقصه‌گران در کمیته فنی بازرگانی و تنظیم پیش‌نویس صورتجلسه گشایش پاکات.",
+            "reporterName": "مهندس احسان بهمنی (کارشناس ارشد تأسیسات و ابزاردقیق)",
+            "photos": [],
+            "createdAt": "1403-07-20T11:00:00Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-01",
+            "date": "۱۴۰۴/۰۱/۱۵",
+            "progressPercent": 22,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-02",
+            "date": "۱۴۰۴/۰۲/۱۵",
+            "progressPercent": 38,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-03",
+            "date": "۱۴۰۴/۰۳/۱۵",
+            "progressPercent": 25,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-04",
+            "date": "۱۴۰۴/۰۴/۱۵",
+            "progressPercent": 46,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-05",
+            "date": "۱۴۰۴/۰۵/۱۵",
+            "progressPercent": 41,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-06",
+            "date": "۱۴۰۴/۰۶/۱۵",
+            "progressPercent": 27,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-07",
+            "date": "۱۴۰۴/۰۷/۱۵",
+            "progressPercent": 49,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-08",
+            "date": "۱۴۰۴/۰۸/۱۵",
+            "progressPercent": 44,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-09",
+            "date": "۱۴۰۴/۰۹/۱۵",
+            "progressPercent": 54,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-10",
+            "date": "۱۴۰۴/۱۰/۱۵",
+            "progressPercent": 48,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-11",
+            "date": "۱۴۰۴/۱۱/۱۵",
+            "progressPercent": 66,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          },
+          {
+            "id": "rep-test-proj-bipc-corrosion-chem-08-12",
+            "date": "۱۴۰۴/۱۲/۱۵",
+            "progressPercent": 88,
+            "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
+            "reporterName": "داده‌ی تستی",
+            "photos": [],
+            "reportType": "monthly",
+            "createdAt": "2026-11-24T20:35:32.636Z"
+          }
+        ],
+        "issues": [
+          {
+            "id": "iss-chem-01",
+            "title": "تأمین رزین وینیل‌استر ضداسید گرید نوولاک با استاندارد بین‌المللی",
+            "description": "رزین‌های مورد نیاز جهت مقاومت در برابر اسید داغ کلرآلکالی نیازمند تاییدیه آزمایشگاه متالورژی است.",
+            "severity": "high",
+            "pillar": "supervision",
+            "assignee": "مهندس الهام زمانی (سرپرست دستگاه نظارت عالیه)",
+            "requiredAction": "اخذ نمونه‌های آزمایشی و تست غوطه‌وری اسیدی در آزمایشگاه آزمون‌گستر جنوب",
+            "dueDate": "۱۴۰۳/۰۸/۱۰",
+            "status": "open",
+            "createdAt": "1403-07-15T09:30:00Z"
+          }
+        ],
+        "statements": [],
+        "payments": [],
+        "attachments": [],
+        "createdAt": "1403-07-01T08:00:00Z",
+        "updatedAt": "1403-07-20T11:00:00Z",
+        "risks": [
+          {
+            "id": "rsk-chem-01",
+            "code": "RSK-01",
+            "title": "خوردگی سریع بستر بتنی حین وقفه تعمیراتی واحد کلرآلکالی به علت میعان گازهای کلر",
+            "category": "environmental",
+            "description": "اتمسفر حاوی گاز کلر مرطوب و اسید کلریدریک تبخیرشده می‌تواند بتن‌های تازه بازسازی‌شده را در کمتر از ۴۸ ساعت تخریب کند.",
+            "rootCause": "خاصیت خورندگی استثنایی ترکیبات کلره در دمای بالای منطقه ویژه",
+            "impactDescription": "طبله کردن لایه‌های کامپوزیت FRP و نفوذ اسید به آرماتورها",
+            "probability": 4,
+            "impact": 5,
+            "score": 20,
+            "severityLevel": "critical",
+            "estimatedCostImpact": 18000000000,
+            "emv": 11700000000,
+            "scheduleDelayDays": 40,
+            "strategy": "avoid",
+            "mitigationPlan": "استقرار سیستم تهویه موضعی پرتابل ضدجرقه با فیلتر کربن فعال و پرایمرزدایی فوری با رزین وینیل‌استر نوولاک بلافاصله پس از سندبلاست.",
+            "contingencyPlan": "عایق‌بندی اضطراری با ورق‌های ترموپلاستیک PVDF پیش‌ساخته.",
+            "earlyWarningTrigger": "سنجش غلظت گاز کلر محیط کارگاه بیش از 0.5 ppm توسط گازسنج‌های پرتابل.",
+            "owner": "مهندس احسان بهمنی (کارشناس ارشد تأسیسات و ابزاردقیق)",
+            "dueDate": "۱۴۰۳/۰۹/۰۱",
+            "residualProbability": 2,
+            "residualImpact": 3,
+            "residualScore": 6,
+            "status": "active",
+            "createdAt": "۱۴۰۳/۰۷/۱۰"
+          }
+        ],
+        "media": [],
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 0,
+          "paidTotal": 0
+        }
+      }
+    ],
+    "budgetCodes": [
+      {
+        "id": "bgt-01",
+        "code": "BGT-1403-CIV-01",
+        "title": "توسعه و احداث تقاطع‌ها، رمپ‌ها و پل‌های شریانی",
+        "budgetType": "capital",
+        "startDate": "1401/06/01",
+        "endDate": "1404/12/29",
+        "estimatedCost": 380000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1401",
+            "proposedBudget": 50000000000,
+            "approvedBudget": 40000000000
+          },
+          {
+            "year": "1402",
+            "proposedBudget": 95000000000,
+            "approvedBudget": 85000000000
+          },
+          {
+            "year": "1403",
+            "proposedBudget": 125000000000,
+            "approvedBudget": 110000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 115000000000,
+            "approvedBudget": 100000000000
+          }
+        ],
+        "description": "سرمایه‌ای - اعتبارات عمرانی مصوب برای تقاطع و رمپ‌های مجتمع",
+        "createdAt": "1403-01-05",
+        "status": "active"
+      },
+      {
+        "id": "bgt-02",
+        "code": "BGT-1403-CIV-02",
+        "title": "احداث خطوط لوله انتقال، مخازن ذخیره و شبکه‌های بازچرخانی آب",
+        "budgetType": "capital",
+        "startDate": "1402/01/01",
+        "endDate": "1404/12/29",
+        "estimatedCost": 250000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1402",
+            "proposedBudget": 70000000000,
+            "approvedBudget": 60000000000
+          },
+          {
+            "year": "1403",
+            "proposedBudget": 85000000000,
+            "approvedBudget": 75000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 100000000000,
+            "approvedBudget": 90000000000
+          }
+        ],
+        "description": "سرمایه‌ای - ارتقای تاب‌آوری سیستم‌های آبرسانی و مخازن ۳۰۰۰ مترمکعبی",
+        "createdAt": "1403-01-05",
+        "status": "active"
+      },
+      {
+        "id": "bgt-05",
+        "code": "BGT-1403-CIV-03",
+        "title": "بهسازی و پایدارسازی ترانشه‌ها و بستر سازه‌های سنگین",
+        "budgetType": "capital",
+        "startDate": "1402/01/01",
+        "endDate": "1404/12/29",
+        "estimatedCost": 110000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1402",
+            "proposedBudget": 30000000000,
+            "approvedBudget": 25000000000
+          },
+          {
+            "year": "1403",
+            "proposedBudget": 40000000000,
+            "approvedBudget": 35000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 45000000000,
+            "approvedBudget": 40000000000
+          }
+        ],
+        "description": "سرمایه‌ای - میکروپایل، نیلینگ و پایدارسازی شیب‌های خاکی و ترانشه‌ها",
+        "createdAt": "1403-01-10",
+        "status": "active"
+      },
+      {
+        "id": "bgt-06",
+        "code": "BGT-1403-MAR-01",
+        "title": "تعمیرات اساسی و نوسازی دلفین‌ها و سازه‌های پهلوگیری اسکله‌ها",
+        "budgetType": "current",
+        "startDate": "1402/01/01",
+        "endDate": "1404/12/29",
+        "estimatedCost": 150000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1402",
+            "proposedBudget": 40000000000,
+            "approvedBudget": 35000000000
+          },
+          {
+            "year": "1403",
+            "proposedBudget": 55000000000,
+            "approvedBudget": 50000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 60000000000,
+            "approvedBudget": 55000000000
+          }
+        ],
+        "description": "جاری - تعمیر بتن، حفاظت کاتدی و تعویض ضربه‌گیرهای اسکله‌های صادراتی",
+        "createdAt": "1403-01-12",
+        "status": "active"
+      },
+      {
+        "id": "bgt-03",
+        "code": "BGT-1403-STD-01",
+        "title": "مطالعات جامع مهندسی پایه، ژئوتکنیک و مقاوم‌سازی سازه‌ها",
+        "budgetType": "current",
+        "startDate": "1402/01/01",
+        "endDate": "1404/12/29",
+        "estimatedCost": 70000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1402",
+            "proposedBudget": 20000000000,
+            "approvedBudget": 18000000000
+          },
+          {
+            "year": "1403",
+            "proposedBudget": 28000000000,
+            "approvedBudget": 25000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 30000000000,
+            "approvedBudget": 25000000000
+          }
+        ],
+        "description": "جاری - خدمات مطالعاتی و نظارتی، ژئوتکنیک و مدل‌سازی بارگذاری پل‌ها",
+        "createdAt": "1403-01-05",
+        "status": "active"
+      },
+      {
+        "id": "bgt-04",
+        "code": "BGT-1403-STD-02",
+        "title": "مطالعات هیدرولوژی حوزه‌های آبریز و ساماندهی زهکشی و سیلاب",
+        "budgetType": "current",
+        "startDate": "1402/06/01",
+        "endDate": "1404/12/29",
+        "estimatedCost": 45000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1402",
+            "proposedBudget": 12000000000,
+            "approvedBudget": 10000000000
+          },
+          {
+            "year": "1403",
+            "proposedBudget": 18000000000,
+            "approvedBudget": 15000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 20000000000,
+            "approvedBudget": 18000000000
+          }
+        ],
+        "description": "جاری - مدل‌سازی هیدرولیکی، کنترل رواناب‌های فصلی و ساماندهی خوریات",
+        "createdAt": "1403-01-05",
+        "status": "active"
+      },
+      {
+        "id": "bgt-1405-01",
+        "code": "BGT-1405-CIV-01",
+        "title": "تکمیل ابنیه تقاطع‌ها، مقاوم‌سازی پل‌ها و اتصال رینگ شریانی",
+        "budgetType": "capital",
+        "startDate": "1402/01/15",
+        "endDate": "1405/12/29",
+        "estimatedCost": 450000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1402",
+            "proposedBudget": 80000000000,
+            "approvedBudget": 70000000000
+          },
+          {
+            "year": "1403",
+            "proposedBudget": 120000000000,
+            "approvedBudget": 110000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 140000000000,
+            "approvedBudget": 125000000000
+          },
+          {
+            "year": "1405",
+            "proposedBudget": 150000000000,
+            "approvedBudget": 135000000000
+          }
+        ],
+        "description": "سرمایه‌ای - اعتبارات مصوب چندساله جهت تکمیل پروژه تقاطع و رمپ‌های اتصالی",
+        "createdAt": "1405-01-05",
+        "status": "active"
+      },
+      {
+        "id": "bgt-1405-02",
+        "code": "BGT-1405-CIV-02",
+        "title": "توسعه فاز دوم خطوط انتقال آب صنعتی و ارتقای ایستگاه پمپاژ",
+        "budgetType": "capital",
+        "startDate": "1403/01/15",
+        "endDate": "1406/12/29",
+        "estimatedCost": 320000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1403",
+            "proposedBudget": 60000000000,
+            "approvedBudget": 50000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 80000000000,
+            "approvedBudget": 75000000000
+          },
+          {
+            "year": "1405",
+            "proposedBudget": 95000000000,
+            "approvedBudget": 85000000000
+          },
+          {
+            "year": "1406",
+            "proposedBudget": 90000000000,
+            "approvedBudget": 80000000000
+          }
+        ],
+        "description": "سرمایه‌ای - اجرای خطوط لوله و مخازن استراتژیک در سنوات ۱۴۰۳ الی ۱۴۰۶",
+        "createdAt": "1405-01-05",
+        "status": "active"
+      },
+      {
+        "id": "bgt-1405-04",
+        "code": "BGT-1405-MAR-01",
+        "title": "بهسازی سیستم‌های ضدحریق و مهاربند اسکله‌های پتروشیمی",
+        "budgetType": "capital",
+        "startDate": "1404/01/01",
+        "endDate": "1406/12/29",
+        "estimatedCost": 200000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1404",
+            "proposedBudget": 55000000000,
+            "approvedBudget": 50000000000
+          },
+          {
+            "year": "1405",
+            "proposedBudget": 70000000000,
+            "approvedBudget": 60000000000
+          },
+          {
+            "year": "1406",
+            "proposedBudget": 85000000000,
+            "approvedBudget": 75000000000
+          }
+        ],
+        "description": "سرمایه‌ای - تجهیز، مقاوم‌سازی و نوسازی اسکله‌ها",
+        "createdAt": "1405-01-10",
+        "status": "active"
+      },
+      {
+        "id": "bgt-1405-03",
+        "code": "BGT-1405-STD-01",
+        "title": "مطالعات پیشرفته مانیتورینگ سلامت سازه و پایش ژئودتیک",
+        "budgetType": "current",
+        "startDate": "1403/01/01",
+        "endDate": "1405/12/29",
+        "estimatedCost": 85000000000,
+        "yearlyBudgets": [
+          {
+            "year": "1403",
+            "proposedBudget": 25000000000,
+            "approvedBudget": 20000000000
+          },
+          {
+            "year": "1404",
+            "proposedBudget": 32000000000,
+            "approvedBudget": 28000000000
+          },
+          {
+            "year": "1405",
+            "proposedBudget": 35000000000,
+            "approvedBudget": 30000000000
+          }
+        ],
+        "description": "جاری - خدمات مطالعاتی و مهندسی ارزش و پایش مستمر رفتار نگاری",
+        "createdAt": "1405-01-05",
+        "status": "active"
+      }
+    ],
+    "costCenters": [
+      {
+        "id": "cc-capital",
+        "code": "CC-CAP",
+        "name": "پروژه‌های سرمایه‌ای",
+        "title": "پروژه‌های سرمایه‌ای",
+        "department": "معاونت فنی و سرمایه‌گذاری‌های زیربنایی BIPC",
+        "managerName": "مهندس محمدرضا رضایی",
+        "description": "اعتبارات و پروژه‌های تملک دارایی‌های سرمایه‌ای، احداث ابنیه، پل‌ها، تقاطع‌ها، تأسیسات و توسعه زیرساخت‌های مجتمع",
+        "budgetCodes": [
+          "BGT-1405-CIV-01",
+          "BGT-1405-CIV-02",
+          "BGT-1405-MAR-01",
+          "BGT-1403-CIV-01",
+          "BGT-1403-CIV-02",
+          "BGT-1403-CIV-03"
+        ],
+        "createdAt": "1403-01-01"
+      },
+      {
+        "id": "cc-operational",
+        "code": "CC-CUR",
+        "name": "جاری",
+        "title": "جاری",
+        "department": "مدیریت بهره‌برداری و پایش مستمر زیربنایی BIPC",
+        "managerName": "مهندس احمد کریمی",
+        "description": "اعتبارات هزینه‌ای، مطالعات جامع، آزمایش‌ها و پایش‌های ژئوتکنیک، هیدرولوژی، تعمیرات اساسی و نگهداری تأسیسات",
+        "budgetCodes": [
+          "BGT-1405-STD-01",
+          "BGT-1403-STD-01",
+          "BGT-1403-STD-02",
+          "BGT-1403-MAR-01"
+        ],
+        "createdAt": "1403-01-01"
+      }
+    ],
+    "clients": [
+      {
+        "id": "cli-01",
+        "name": "شرکت آب‌نیرو بندر امام (تولید و توزیع یوتیلیتی)",
+        "code": "BIPC-UTL",
+        "type": "subsidiary",
+        "managerName": "مهندس محمدرضا موسوی",
+        "liaisonName": "مهندس پیمان یزدانی",
+        "phone": "۰۶۱-۵۲۲۲۴۳۰۱ (داخلی ۴۳۰۱)",
+        "mobile": "۰۹۱۶۱۵۲۴۳۰۱",
+        "email": "abniroo@bipc.ir",
+        "location": "سایت ۴ - مجتمع واحدهای تولید بخار و تصفیه‌خانه آب صنعتی",
+        "status": "active",
+        "description": "متقاضی پروژه‌های آبرسانی، بهسازی تصفیه‌خانه‌های صنعتی، شبکه‌های توزیع یوتیلیتی و سیستم‌های انتقال آب خام و خنک‌کننده مجتمع",
+        "createdAt": "۱۴۰۱/۰۱/۱۵"
+      },
+      {
+        "id": "cli-02",
+        "name": "شرکت بسپاران بندر امام (واحدهای پلیمری و الفین)",
+        "code": "BIPC-BAS",
+        "type": "subsidiary",
+        "managerName": "مهندس احمد کریمی‌فر",
+        "liaisonName": "مهندس مجید صادقی",
+        "phone": "۰۶۱-۵۲۲۲۴۴۱۰ (داخلی ۴۴۱۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۴۱۰",
+        "email": "basparan@bipc.ir",
+        "location": "سایت ۲ پتروشیمی بندر امام - واحدهای HD, LD, PP, PVC",
+        "status": "active",
+        "description": "متقاضی توسعه سوله‌ها و انبارهای بسته‌بندی پتروشیمی، بهسازی تأسیسات انبارش گرانول و بتن‌ریزی محوطه‌های بارگیری محصولات پلیمری",
+        "createdAt": "۱۴۰۱/۰۲/۱۰"
+      },
+      {
+        "id": "cli-05",
+        "name": "شرکت خوارزمی بندر امام (واحدهای یوتیلیتی و مواد شیمیایی)",
+        "code": "BIPC-KHW",
+        "type": "subsidiary",
+        "managerName": "مهندس علیرضا دانشیار",
+        "liaisonName": "مهندس سعید مرعشی",
+        "phone": "۰۶۱-۵۲۲۲۴۶۳۰ (داخلی ۴۶۳۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۶۳۰",
+        "email": "kharazmi@bipc.ir",
+        "location": "سایت ۳ - واحدهای تفکیک هوا و مخازن ذخیره اسید و قلیا",
+        "status": "active",
+        "description": "متقاضی احداث فونداسیون مخازن اسید کلریدریک و سود کاستیک، کانال‌های کابل و لوله مقاوم در برابر خوردگی و محوطه‌سازی کارگاهی",
+        "createdAt": "۱۴۰۱/۰۳/۰۵"
+      },
+      {
+        "id": "cli-03",
+        "name": "شرکت فرآورش بندر امام (واحدهای تفکیک گاز، الفین و آروماتیک)",
+        "code": "BIPC-FAR",
+        "type": "subsidiary",
+        "managerName": "دکتر فرشید کاظمی",
+        "liaisonName": "مهندس مسعود نادری",
+        "phone": "۰۶۱-۵۲۲۲۴۵۲۰ (داخلی ۴۵۲۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۵۲۰",
+        "email": "faravaresh@bipc.ir",
+        "location": "سایت ۱ - واحدهای تفکیک میعانات گازی NF و آروماتیک",
+        "status": "active",
+        "description": "متقاضی بهسازی پایپ‌رک‌های شریانی خطوط انتقال خوراک و محصولات، فونداسیون کمپرسورها، دیواره‌های آتش‌بند و حوضچه‌های جمع‌آوری پساب نفتی",
+        "createdAt": "۱۴۰۱/۰۲/۲۰"
+      },
+      {
+        "id": "cli-06",
+        "name": "شرکت کیمیا بندر امام (واحدهای کلرآلکالی، MTBE و وینیل کلراید)",
+        "code": "BIPC-KIM",
+        "type": "subsidiary",
+        "managerName": "مهندس هادی سهرابی",
+        "liaisonName": "مهندس بهزاد نوری",
+        "phone": "۰۶۱-۵۲۲۲۴۷۴۰ (داخلی ۴۷۴۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۷۴۰",
+        "email": "kimiabipc@bipc.ir",
+        "location": "سایت ۱ پتروشیمی بندر امام - جنب واحد کلرآلکالی",
+        "status": "active",
+        "description": "متقاضی بازسازی و مقاوم‌سازی سازه‌های بتنی در محیط‌های خورنده شیمیایی، بهسازی پیت‌های جمع‌آوری شورابه و کانال‌های تأسیساتی",
+        "createdAt": "۱۴۰۱/۰۴/۱۲"
+      },
+      {
+        "id": "cli-07",
+        "name": "مدیریت ارشد بهره‌برداری و هماهنگی تولید",
+        "code": "BIPC-OPS",
+        "type": "management",
+        "managerName": "مهندس بهرام افشاری",
+        "liaisonName": "مهندس کامران رستمی",
+        "phone": "۰۶۱-۵۲۲۲۴۱۵۰ (داخلی ۴۱۵۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۱۵۰",
+        "email": "operations@bipc.ir",
+        "location": "ساختمان اداری مرکزی - طبقه ۲، اتاق ۲۰۱",
+        "status": "active",
+        "description": "متقاضی احداث اتاق‌های کنترل متمرکز، ساختمان‌های پایش فرآیندی و سالن‌های مانیتورینگ آنلاین دیسپاچینگ تولید مجتمع",
+        "createdAt": "۱۴۰۱/۰۱/۲۰"
+      },
+      {
+        "id": "cli-04",
+        "name": "مدیریت ایمنی، بهداشت، محیط‌زیست و پدافند غیرعامل (HSE)",
+        "code": "BIPC-HSE",
+        "type": "office",
+        "managerName": "مهندس حمیدرضا شمس",
+        "liaisonName": "مهندس جواد مرادی",
+        "phone": "۰۶۱-۵۲۲۲۴۲۰۰ (داخلی ۴۲۰۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۲۰۰",
+        "email": "hse@bipc.ir",
+        "location": "ساختمان مرکزی آتش‌نشانی و ایمنی مجتمع - جنب میدان خلیج‌فارس",
+        "status": "active",
+        "description": "متقاضی احداث و تجهیز ایستگاه‌های اطفای حریق، شبکه هیدرانت‌های آتش‌نشانی، پناهگاه‌های اضطراری، تصفیه پساب زیست‌محیطی و محوطه‌های مدیریت پسماند صنعتی",
+        "createdAt": "۱۴۰۱/۰۱/۰۱"
+      },
+      {
+        "id": "cli-08",
+        "name": "مدیریت بازرگانی، تدارکات کالا و انبارها",
+        "code": "BIPC-COMM",
+        "type": "management",
+        "managerName": "دکتر امین سعیدی",
+        "liaisonName": "مهندس فریدون بهادری",
+        "phone": "۰۶۱-۵۲۲۲۴۲۸۰ (داخلی ۴۲۸۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۲۸۰",
+        "email": "commerce@bipc.ir",
+        "location": "مجتمع انبارهای مرکزی شماره ۱ و ۲ - جنب درب ورودی اسکله",
+        "status": "active",
+        "description": "متقاضی نوسازی سوله‌های سرپوشیده انبارش متریال، باسکول‌های توزین تریلر، جاده‌های دسترسی بارگیری و قفسه‌بندی مکانیزه انبار کالا",
+        "createdAt": "۱۴۰۱/۰۵/۰۱"
+      },
+      {
+        "id": "cli-09",
+        "name": "مدیریت تعمیرات عمومی و نگهداری تجهیزات مرکزی",
+        "code": "BIPC-MAINT",
+        "type": "management",
+        "managerName": "مهندس مصطفی نعمتی",
+        "liaisonName": "مهندس رضا کیانی",
+        "phone": "۰۶۱-۵۲۲۲۴۳۹۰ (داخلی ۴۳۹۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۳۹۰",
+        "email": "maintenance@bipc.ir",
+        "location": "کارگاه‌های مرکزی تعمیرات مکانیک و برق - سایت ۳",
+        "status": "active",
+        "description": "متقاضی بهسازی جرثقیل‌های سقفی کارگاه مرکزی، احداث فونداسیون‌های آزمایش ماشین‌آلات دوار و نوسازی کانال‌های تأسیسات کارگاهی",
+        "createdAt": "۱۴۰۱/۰۵/۱۵"
+      },
+      {
+        "id": "cli-11",
+        "name": "مدیریت حراست، انتظامات و حفاظت فیزیکی مجتمع",
+        "code": "BIPC-SEC",
+        "type": "office",
+        "managerName": "مهندس صادق یوسفی",
+        "liaisonName": "مهندس علی کمالی",
+        "phone": "۰۶۱-۵۲۲۲۴۱۰۰ (داخلی ۴۱۰۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۱۰۰",
+        "email": "herasat@bipc.ir",
+        "location": "ساختمان گیت‌های ورودی اصلی و کنترل تردد مجتمع",
+        "status": "active",
+        "description": "متقاضی احداث گیت‌های تردد مکانیزه، سامانه‌های مانیتورینگ دوربین مداربسته پیرامونی، برجک‌های دیدبانی و فنس‌کشی امنیتی مجتمع",
+        "createdAt": "۱۴۰۱/۰۲/۲۵"
+      },
+      {
+        "id": "cli-10",
+        "name": "مدیریت خدمات فنی، مهندسی و بازرسی تجهیزات",
+        "code": "BIPC-ENG",
+        "type": "management",
+        "managerName": "مهندس شاهرخ حبیبی",
+        "liaisonName": "مهندس نیما اعتمادی",
+        "phone": "۰۶۱-۵۲۲۲۴۱۷۰ (داخلی ۴۱۷۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۱۷۰",
+        "email": "engineering@bipc.ir",
+        "location": "ساختمان خدمات فنی و آزمایشگاه‌های مرکزی - طبقه ۱",
+        "status": "active",
+        "description": "متقاضی نوسازی آزمایشگاه‌های مرجع آزمون نمونه‌های شیمیایی، اتاق‌های آزمایش کنترل کیفی و زیرساخت‌های استقرار تجهیزات کالیبراسیون",
+        "createdAt": "۱۴۰۱/۰۶/۱۰"
+      },
+      {
+        "id": "cli-12",
+        "name": "مدیریت منابع انسانی، خدمات اداری، اجتماعی و رفاهی",
+        "code": "BIPC-HR",
+        "type": "management",
+        "managerName": "مهندس کوروش صادقی",
+        "liaisonName": "مهندس سامان احمدی",
+        "phone": "۰6۱-۵۲۲۲۴۰۵۰ (داخلی ۴۰۵۰)",
+        "mobile": "۰۹۱۶۱۵۲۴۰۵۰",
+        "email": "hr@bipc.ir",
+        "location": "ساختمان اداری مرکزی - طبقه ۱، و شهرک‌های مسکونی مجتمع",
+        "status": "active",
+        "description": "متقاضی احداث و تجهیز سالن‌های ورزشی، غذاخوری‌های مرکزی پرسنل، درمانگاه طب صنعتی، بهسازی رستوران و اقامتگاه‌های کارشناسی مجتمع",
+        "createdAt": "۱۴۰۱/۰۴/۱۸"
+      }
+    ],
+    "infrastructurePersonnel": [
+      {
+        "id": "inf-06",
+        "fullName": "سرکار خانم فاطمه مختاری",
+        "role": "کارشناس اعتبارات، بودجه و تخصیص منابع مالی",
+        "department": "امور مالی و بودجه طرح‌های سرمایه‌ای",
+        "personnelCode": "۸۷۸۹۰",
+        "nationalId": "۱۸۱۴۴۹۱۲۸۷",
+        "phone": "۰۶۱-۵۲۲۲۳۴۳۰",
+        "mobile": "۰۹۱۶۳۳۳۸۸۷۷",
+        "email": "f.mokhtari@bipc.ir",
+        "expertise": "کارشناسی ارشد حسابداری و مدیریت مالی - تطبیق اسناد پرداخت با کدهای بودجه مصوب مجمع و مراکز هزینه BIPC",
+        "status": "active",
+        "notes": "کنترل اعتبارات مصوب سالانه، ثبت دستور پرداخت‌ها و گواهی تأمین اعتبار پیش از برگزاری مناقصات",
+        "createdAt": "۱۴۰۲/۰۶/۱۰"
+      },
+      {
+        "id": "inf-02",
+        "fullName": "مهندس آرش مرادی",
+        "role": "کارشناس ارشد برنامه‌ریزی و کنترل پروژه (EVM)",
+        "department": "برنامه‌ریزی، کنترل پیشرفت و تاخیرات پیمان‌ها",
+        "personnelCode": "۸۹۰۳۴",
+        "nationalId": "۱۸۲۴۴۵۶۷۸۱",
+        "phone": "۰۶۱-۵۲۲۲۳۴۸۰",
+        "mobile": "۰۹۱۶۴۴۴۳۳۲۲",
+        "email": "a.moradi@bipc.ir",
+        "expertise": "مهندسی صنایع - سیستم‌های مدیریت ارزش کسب‌شده (EVM)، تحلیل مسیر بحرانی و زمان‌بندی پریماورا P6",
+        "status": "active",
+        "notes": "مسئول مستقیم ارزیابی لوایح تاخیرات مجاز و غیرمجاز پیمانکاران، تدوین خطوط مبنا و گزارش‌های ماهانه هیئت‌مدیره",
+        "createdAt": "۱۴۰۲/۰۳/۱۵"
+      },
+      {
+        "id": "inf-08",
+        "fullName": "مهندس احسان بهمنی",
+        "role": "کارشناس ارشد تأسیسات الکتریکال و ابزاردقیق",
+        "department": "امور زیربنایی - واحد برق و سیستم‌های پایش",
+        "personnelCode": "۸۹۵۰۱",
+        "nationalId": "۱۸۱۶۶۷۰۲۱۴",
+        "phone": "۰۶۱-۵۲۲۲۳۴۷۲",
+        "mobile": "۰۹۱۶۵۵۵۹۰۱۰",
+        "email": "e.bahmani@bipc.ir",
+        "expertise": "مهندسی برق قدرت - پست‌های ۲۰ کیلوولت، خطوط کابل فشار متوسط، سیستم‌های اتصال زمین (Earthing) و اسکادا",
+        "status": "active",
+        "notes": "پایش مستمر سامانه‌های اعلام و اطفای حریق، حفاظت کاتدی اسکله‌ها و کابل‌کشی‌های فشار قوی",
+        "createdAt": "۱۴۰۲/۰۷/۰۱"
+      },
+      {
+        "id": "inf-05",
+        "fullName": "مهندس رضا شمس",
+        "role": "کارشناس ارشد هماهنگی تأسیسات مکانیک و هیدرولیک",
+        "department": "اداره امور زیربنایی و خطوط انتقال",
+        "personnelCode": "۸۶۳۲۰",
+        "nationalId": "۱۷۵۱۲۰۹۳۴۱",
+        "phone": "۰۶۱-۵۲۲۲۳۴۲۲",
+        "mobile": "۰۹۱۲۵۵۵۳۳۸۸",
+        "email": "r.shams@bipc.ir",
+        "expertise": "مهندسی مکانیک سیالات - سیستم‌های آب خنک‌کننده، خطوط یوتیلیتی، پساب صنعتی و شبکه‌های اطفای حریق",
+        "status": "active",
+        "notes": "نماینده فنی امور زیربنایی در اتصال شبکه‌های آب خنک‌کننده و رواناب‌ها با شرکت‌های آب‌نیرو و بسپاران",
+        "createdAt": "۱۴۰۲/۰۵/۰۱"
+      },
+      {
+        "id": "inf-03",
+        "fullName": "مهندس سارا شریفی",
+        "role": "کارشناس ارشد قراردادها، مناقصات و امور مالی پیمان‌ها",
+        "department": "امور حقوقی، پیمان‌ها و رسیدگی",
+        "personnelCode": "۸۸۴۵۰",
+        "nationalId": "۱۷۵۳۳۴۴۵۵۶",
+        "phone": "۰۶۱-۵۲۲۲۳۴۹۱",
+        "mobile": "۰۹۱۲۹۹۹۶۶۷۷",
+        "email": "s.sharifi@bipc.ir",
+        "expertise": "کارشناسی ارشد مدیریت قراردادها - شرایط عمومی پیمان (نشریه ۴۳۱۱ و استانداردهای فیدیک FIDIC)",
+        "status": "active",
+        "notes": "رسیدگی به صورت‌وضعیت‌های موقت و قطعی، محاسبات تعدیل نرخ ارز و مصالح، ضمانت‌نامه‌ها و کنترل سقف پیمان‌ها",
+        "createdAt": "۱۴۰۲/۰۴/۰۱"
+      },
+      {
+        "id": "inf-01",
+        "fullName": "مهندس علیرضا رضایی",
+        "role": "رئیس امور زیربنایی و ناظر عالیه طرح‌ها",
+        "department": "اداره امور زیربنایی و طرح‌های توسعه",
+        "personnelCode": "۸۳۴۲۱",
+        "nationalId": "۱۷۵۰۴۸۹۲۱۴",
+        "phone": "۰۶۱-۵۲۲۲۳۴۱۱",
+        "mobile": "۰۹۱۲۳۴۵۶۷۸۹",
+        "email": "a.rezaei@bipc.ir",
+        "expertise": "کارشناسی ارشد مهندسی عمران سازه - مدیریت پروژه‌های صنعتی و توسعه زیرساخت‌های پتروشیمی",
+        "status": "active",
+        "notes": "بیش از ۱۵ سال سابقه راهبری طرح‌های جامع زیرساختی، پایپ‌رک‌های شریانی و سازه‌های سنگین پتروشیمی بندر امام",
+        "createdAt": "۱۴۰۲/۰۱/۱۵"
+      },
+      {
+        "id": "inf-04",
+        "fullName": "مهندس نوید ایزدی",
+        "role": "سرپرست ایمنی، بهداشت و محیط‌زیست امور زیربنایی (HSE)",
+        "department": "مدیریت ایمنی، بهداشت و پدافند غیرعامل",
+        "personnelCode": "۸۴۱۲۹",
+        "nationalId": "۱۷۴۱۱۸۹۳۲۰",
+        "phone": "۰۶۱-۵۲۲۲۳۵۱۴",
+        "mobile": "۰۹۱۶۷۷۷۲۲۳۳",
+        "email": "n.izadi@bipc.ir",
+        "expertise": "کارشناسی ارشد مهندسی ایمنی صنعتی - صدور پروانه‌های کار گرم، سرد و حفاری در زون‌های حساس فرآیندی (PTW)",
+        "status": "active",
+        "notes": "هماهنگ‌کننده مجوزهای کار گرم شبانه در مجاورت فلر و خطوط هیدروکربوری شرکت فرآورش و واحدهای الفین",
+        "createdAt": "۱۴۰۲/۰۴/۲۰"
+      },
+      {
+        "id": "inf-07",
+        "fullName": "مهندس کیوان صبوری",
+        "role": "کارشناس ارشد ژئوتکنیک و مقاومت مصالح",
+        "department": "دفتر مطالعات جامع و ژئوتکنیک",
+        "personnelCode": "۸۵۹۱۲",
+        "nationalId": "۱۷۵۴۴۸۲۹۱۰",
+        "phone": "۰۶۱-۵۲۲۲۳۴۶۵",
+        "mobile": "۰۹۱۲۸۸۸۱۹۲۰",
+        "email": "k.sabouri@bipc.ir",
+        "expertise": "کارشناسی ارشد مکانیک خاک و پی - بهسازی خاک‌های روانگرا، بارگذاری شمع‌های بتنی و مقاومت در برابر محیط‌های خورنده",
+        "status": "active",
+        "notes": "بررسی نتایج آزمایشگاهی مقاومت فشاری نمونه‌های بتن، خاکبرداری ترانشه‌ها و آزمون‌های غیرمخرب سازه‌ای",
+        "createdAt": "۱۴۰۲/۰۶/۲۰"
+      }
+    ],
+    "supervisors": [
+      {
+        "id": "sup-08",
+        "fullName": "دکتر مونا رادمنش",
+        "role": "ناظر ارشد مطالعات هیدرولوژی و پساب‌های صنعتی",
+        "field": "مهندسی محیط‌زیست و هیدرولوژی",
+        "organization": "مهندسین مشاور آب و محیط‌زیست خلیج فارس",
+        "licenseNumber": "ن-ت-۳۰۱۹۴",
+        "grade": "پایه ۱ نظارت",
+        "phone": "۰۲۱-۸۸۴۳۲۱۹۰",
+        "mobile": "۰۹۱۲۴۴۴۷۱۸۲",
+        "email": "m.radmanesh@persian-gulf-env.org",
+        "expertise": "دکتری مهندسی آب و محیط‌زیست - مدلسازی سیلاب، استانداردهای تخلیه پساب، واحدهای ZLD و پایش شیمیایی خوریات",
+        "status": "active",
+        "notes": "نظارت بر داده‌های آزمایشگاهی پساب‌های اسیدی و رواناب‌های هیدروکربوری سایت‌های صنعتی",
+        "createdAt": "۱۴۰۲/۰۹/۰۱"
+      },
+      {
+        "id": "sup-04",
+        "fullName": "مهندس الهام زمانی",
+        "role": "سرپرست دستگاه نظارت مقیم مهندسین مشاور",
+        "field": "نظارت عالیه و هماهنگی دفتر فنی مشاور",
+        "organization": "مهندسین مشاور سازه‌پردازان پترو",
+        "licenseNumber": "ن-ت-۲۱۸۴۳",
+        "grade": "پایه ۱ نظارت",
+        "phone": "۰۲۱-۲۲۶۵۴۱۸۰",
+        "mobile": "۰۹۱۲۵۵۵۱۴۲۳",
+        "email": "zamani@sazehpardazan.ir",
+        "expertise": "مهندسی عمران - کنترل کیفیت اجرای قالب‌بندی، آرماتوربندی، اتصالات پیچ و مهره گرید ۱۰.۹ و تطابق با شیت‌های فاز ۲",
+        "status": "active",
+        "notes": "مسئول بررسی و تایید صورت‌وضعیت‌های کارکرد پیمانکاران و شیت‌های آزمایشگاهی مصالح",
+        "createdAt": "۱۴۰۲/۰۲/۲۰"
+      },
+      {
+        "id": "sup-03",
+        "fullName": "مهندس بیژن کیانی",
+        "role": "ناظر مقیم مکانیک، پایپینگ و تأسیسات هیدرولیک",
+        "field": "مکانیک سیالات، خطوط لوله و پمپاژ",
+        "organization": "امور آب و انرژی (یوتیلیتی)",
+        "licenseNumber": "ن-خ-۱۵۶۰۱",
+        "grade": "پایه ۱ نظام مهندسی",
+        "phone": "۰۶۱-۵۲۲۲۳۵۴۰",
+        "mobile": "۰۹۱۲۱۱۱۵۵۴۴",
+        "email": "b.kiani@bipc.ir",
+        "expertise": "مهندسی مکانیک سیالات - خطوط لوله کربن‌استیل و GRP آب دریا، شیرآلات پروانه‌ای سنگین و بوسترهای پمپاژ",
+        "status": "active",
+        "notes": "ناظر مقیم در عملیات لوله‌گذاری خطوط آب خنک‌کننده ۱۲۰۰ میلیمتری و تست‌های هیدروستاتیک شبکه",
+        "createdAt": "۱۴۰۲/۰۵/۱۰"
+      },
+      {
+        "id": "sup-06",
+        "fullName": "مهندس داود رستمی",
+        "role": "ناظر سیستم‌های ابزار دقیق، اتوماسیون و تله‌متری",
+        "field": "ابزار دقیق، ترانسمیترها و اتوماسیون صنعتی",
+        "organization": "دستگاه نظارت کارفرما",
+        "licenseNumber": "ن-خ-۱۶۷۲۲",
+        "grade": "پایه ۲ نظام مهندسی",
+        "phone": "۰۶۱-۵۲۲۲۳۴۴۸",
+        "mobile": "۰۹۱۶۹۹۹۴۴۳۳",
+        "email": "d.rostami@bipc.ir",
+        "expertise": "مهندسی ابزار دقیق - سیستم‌های مانیتورینگ آنلاین دبی‌سنج‌ها، فلومترهای التراسونیک، شیرهای کنترلی و مانیتورینگ SCADA",
+        "status": "active",
+        "notes": "نظارت بر تست لوپ‌ها و کالیبراسیون تجهیزات ابزاردقیق حوضچه‌های پساب و ایستگاه‌های پمپاژ",
+        "createdAt": "۱۴۰۲/۰۶/۱۵"
+      },
+      {
+        "id": "sup-07",
+        "fullName": "مهندس فرهاد قنبری",
+        "role": "ناظر مقیم سازه‌های دریایی و اسکله‌ها",
+        "field": "سازه دریایی و سواحل",
+        "organization": "مهندسین مشاور بنادر و سواحل دریاگستر پارس",
+        "licenseNumber": "ن-خ-۱۸۹۲۳",
+        "grade": "پایه ۱ نظام مهندسی",
+        "phone": "۰۶۱-۵۲۳۳۸۹۰۰",
+        "mobile": "۰۹۱۲۴۴۹۰۱۸۲",
+        "email": "f.ghanbari@daryagostar.ir",
+        "expertise": "مهندسی سازه‌های دریایی - بهسازی شمع‌های دریایی لوله‌ای، حفاظت کاتدی در اسپلش‌زون، فندرهای الاستومری و مهاربندها",
+        "status": "active",
+        "notes": "نظارت بر عملیات اجرایی بارج کارگاهی و تعمیرات بتنی اسکله‌های صادراتی ۴ در خورموسی",
+        "createdAt": "۱۴۰۲/۰۸/۱۰"
+      },
+      {
+        "id": "sup-01",
+        "fullName": "مهندس مریم حسینی",
+        "role": "مدیر پروژه و سرپرست دستگاه نظارت سیویل و سازه",
+        "field": "سیویل، بتن آرمه و ابنیه سنگین صنعتی",
+        "organization": "اداره نظارت بر پروژه‌های عمرانی کارفرما",
+        "licenseNumber": "ن-خ-۱۴۰۹۸",
+        "grade": "پایه ارشد نظام مهندسی",
+        "phone": "۰۶۱-۵۲۲۲۳۴۲۵",
+        "mobile": "۰۹۱۶۲۲۲۸۸۹۹",
+        "email": "m.hosseini@bipc.ir",
+        "expertise": "کارشناسی ارشد سازه‌های هیدرولیکی و بتن آرمه - کنترل پایپ‌رک‌ها، فونداسیون تجهیزات دوار و شمع‌های بتنی",
+        "status": "active",
+        "notes": "سرپرست مستقیم نظارت کارگاهی پروژه‌های پایپ‌رک شریانی، سوله انبار بسپاران و ایستگاه‌های بتنی",
+        "createdAt": "۱۴۰۲/۰۲/۱۰"
+      },
+      {
+        "id": "sup-05",
+        "fullName": "مهندس پژمان ناصری",
+        "role": "سرپرست بازرسی فنی و کنترل کیفیت جوش و بتن (QA/QC)",
+        "field": "بازرسی فنی و آزمون‌های غیرمخرب (NDT)",
+        "organization": "شرکت بازرسی فنی و کنترل کیفیت آزمون‌گستر جنوب",
+        "licenseNumber": "گ-ب-۰۹۴۲",
+        "grade": "گواهینامه بین‌المللی Level III ASNT و تاییدیه رسمی کارفرما",
+        "phone": "۰۶۱-۵۲۳۴۹۰۱۰",
+        "mobile": "۰۹۱۶۳۵۲۱۱۸۸",
+        "email": "naseri@azmoongostar.com",
+        "expertise": "تست‌های التراسونیک UT، رادیوگرافی صنعتی RT، مایعات نافذ PT و نمونه‌گیری فشاری و نفوذپذیری بتن",
+        "status": "active",
+        "notes": "آزمایشگاه مستقل مقیم سایت جهت صدور سرتیفیکیت کنترل کیفی شمع‌ها، جوش‌های فلزی و ژاکتینگ شمع‌های دریایی",
+        "createdAt": "۱۴۰۲/۰۵/۰۱"
+      },
+      {
+        "id": "sup-02",
+        "fullName": "مهندس کامران صادقی",
+        "role": "ناظر ارشد برق، صاعقه‌گیر و تأسیسات زیربنایی",
+        "field": "برق و تأسیسات الکتریکال صنعتی",
+        "organization": "واحد تأسیسات الکتریکال و ابزار دقیق",
+        "licenseNumber": "ن-خ-۱۲۸۵۰",
+        "grade": "پایه ۱ نظام مهندسی",
+        "phone": "۰۶۱-۵۲۲۲۳۴۳۳",
+        "mobile": "۰۹۱۶۳۱۱۴۴۵۵",
+        "email": "k.sadeghi@bipc.ir",
+        "expertise": "مهندسی برق قدرت - پست‌های GIS با سطوح ولتاژ ۲۰ کیلوولت، باس‌داکت‌ها، سیستم ارتینگ و روشنایی صنعتی ضد انفجار",
+        "status": "active",
+        "notes": "نظارت بر خطوط تغذیه برق اضطراری، ایستگاه آتش‌نشانی شماره ۳ و تابلوهای فشار متوسط",
+        "createdAt": "۱۴۰۲/۰۳/۰۱"
+      }
+    ],
+    "contractors": [
+      {
+        "id": "con-03",
+        "name": "شرکت انرژی‌صنعت کارون",
+        "type": "contractor",
+        "ceoName": "مهندس صادق امینی",
+        "representative": "مهندس بهمن کیانی (سرپرست اجرایی برق و مکانیک)",
+        "nationalId": "۱۰۴۲۰۰۳۹۱۸۲",
+        "regNumber": "۱۲۳۴۰",
+        "grade": "رتبه ۲ نیرو و تأسیسات، رتبه ۳ کاوش‌های زمینی",
+        "specialty": "کابل‌کشی فشار متوسط و ضعیف، احداث پست‌های ۲۰ کیلوولت، اجرای کانال‌های زهکشی و خطوط پساب",
+        "phone": "۰۶۱-۳۳۳۳۵۴۸۰",
+        "mobile": "۰۹۱۶۷۸۹۲۳۴۵",
+        "email": "karun.energy@k-energy.ir",
+        "address": "ماهشهر، فاز ۴، بلوار دانشجو، مجتمع پارس، طبقه ۳",
+        "evaluationScore": 91,
+        "status": "active",
+        "notes": "مجری پروژه مدل‌سازی و اجرای کانال‌های هدایت رواناب صنعتی و کابل‌های تغذیه سایت",
+        "createdAt": "۱۴۰۲/۰۳/۱۰"
+      },
+      {
+        "id": "con-05",
+        "name": "شرکت توسعه ابنیه و تأسیسات البرز ماهشهر",
+        "type": "contractor",
+        "ceoName": "مهندس حمیدرضا گودرزی",
+        "representative": "مهندس حامد باقری (مدیر کارگاه)",
+        "nationalId": "۱۰۸۶۱۷۸۹۰۱۲",
+        "regNumber": "۹۲۳۰",
+        "grade": "رتبه ۲ ابنیه و ساختمان، رتبه ۳ تأسیسات",
+        "specialty": "احداث ساختمان‌های اداری و صنعتی ضد انفجار (Blast Resistant)، مخازن بتنی آب و ایستگاه‌های آتش‌نشانی",
+        "phone": "۰۶۱-۵۲۲۲۹۰۰۸",
+        "mobile": "۰۹۱۲۸۸۸۴۵۲۰",
+        "email": "alborz.mahshahr@yahoo.com",
+        "address": "بندر ماهشهر، خیابان ۲۲ بهمن، ساختمان نگین، طبقه ۲",
+        "evaluationScore": 87,
+        "status": "active",
+        "notes": "پیمانکار احداث ایستگاه آتش‌نشانی شماره ۳ و مخزن بتنی ۵۰۰۰ مترمکعبی اطفای حریق واحدهای الفین",
+        "createdAt": "۱۴۰۲/۰۵/۱۵"
+      },
+      {
+        "id": "con-04",
+        "name": "شرکت عمران و ژئوتکنیک ساحل نیلگون",
+        "type": "contractor",
+        "ceoName": "مهندس محمدرضا داوودی",
+        "representative": "مهندس علی پناهی (سرپرست کارگاه حفاری و سازه‌های دریایی)",
+        "nationalId": "۱۰۸۶۱۴۲۰۰۹۰",
+        "regNumber": "۶۱۱۵",
+        "grade": "رتبه ۱ کاوش‌های زمینی و رتبه ۱ سازه‌های دریایی",
+        "specialty": "شمع‌کوبی دریایی و خاکی، بهسازی خاک ساحلی، ژاکتینگ بتنی شمع‌های اسکله و بارج‌های شناور کارگاهی",
+        "phone": "۰۶۱-۵۲۳۴۱۱۹۰",
+        "mobile": "۰۹۱۶۱۱۱۸۲۳۰",
+        "email": "sahel.nilgoon@gmail.com",
+        "address": "بندر امام خمینی، منطقه ویژه اقتصادی، جاده ورودی اسکله‌های پتروشیمی",
+        "evaluationScore": 93,
+        "status": "active",
+        "notes": "پیمانکار اجرای مطالعات ژئوتکنیک شمع‌های پایپ‌رک و تعمیرات اساسی اسکله صادراتی شماره ۴",
+        "createdAt": "۱۴۰۲/۰۴/۰۵"
+      },
+      {
+        "id": "con-06",
+        "name": "شرکت فنی مهندسی پیشگامان پایپینگ آریا",
+        "type": "contractor",
+        "ceoName": "مهندس نادر شجاعی",
+        "representative": "مهندس کوروش صادقی (مدیر پروژه کارگاه)",
+        "nationalId": "۱۰۱۰۳۹۸۴۱۲۰",
+        "regNumber": "۱۸۴۴۰",
+        "grade": "رتبه ۲ نفت، گاز و پتروشیمی و رتبه ۲ تأسیسات",
+        "specialty": "اجرای خطوط لوله پلی‌اتیلن و فلزی در محیط‌های اسیدی، پوشش‌های کامپوزیت ضدخوردگی و حوضچه‌های خنثی‌سازی",
+        "phone": "۰۲۱-۸۸۲۲۳۳۴۰",
+        "mobile": "۰۹۱۲۶۶۶۹۰۱۱",
+        "email": "info@pishgaman-piping.ir",
+        "address": "اهواز، امانیه، خیابان سقراط، ساختمان آریا، طبقه ۴",
+        "evaluationScore": 89,
+        "status": "active",
+        "notes": "پیمانکار تخصصی بهسازی سازه‌های بتنی در محیط‌های شدیداً خورنده و خطوط انتقال شورابه کیمیا",
+        "createdAt": "۱۴۰۲/۰۶/۰۱"
+      },
+      {
+        "id": "con-02",
+        "name": "شرکت مهندسی و بازرگانی تجهیزگستر اروند",
+        "type": "contractor",
+        "ceoName": "مهندس بابک توکلی",
+        "representative": "مهندس رضا نادری (مدیر پروژه پیمانکار)",
+        "nationalId": "۱۰۸۶۱۱۸۹۲۳۴",
+        "regNumber": "۸۹۴۳",
+        "grade": "رتبه ۱ صنعت و معدن، رتبه ۲ تأسیسات و تجهیزات",
+        "specialty": "نصب خطوط لوله قطور فولادی، پایپینگ استنلس استیل، حوضچه‌های پمپاژ و مخازن فرآیندی",
+        "phone": "۰۶۱-۵۳۳۲۴۱۸۸",
+        "mobile": "۰۹۱۶۲۲۲۳۱۴۴",
+        "email": "arvand.tajhiz@gmail.com",
+        "address": "منطقه ویژه اقتصادی پتروشیمی، سایت ۳، پلاک ۴۲",
+        "evaluationScore": 89,
+        "status": "active",
+        "notes": "پیمانکار مجری پروژه نوسازی خطوط لوله آب خنک‌کننده صنعتی و حوضچه‌های پمپاژ آب‌نیرو",
+        "createdAt": "۱۴۰۲/۰۲/۲۰"
+      },
+      {
+        "id": "con-01",
+        "name": "شرکت مهندسی و ساختمانی جنوب سدید",
+        "type": "contractor",
+        "ceoName": "مهندس احمد کریمی",
+        "representative": "مهندس وحید سعادتی (سرپرست کارگاه)",
+        "nationalId": "۱۰۱۰۲۸۳۴۹۵۰",
+        "regNumber": "۲۱۸۹۴",
+        "grade": "رتبه ۱ ابنیه و رتبه ۲ تأسیسات و تجهیزات",
+        "specialty": "عملیات خاکی سنگین، شمع‌کوبی، اجرای پایپ‌رک‌های بتنی و فلزی، و سازه‌های سنگین صنعتی",
+        "phone": "۰۲۱-۸۸۷۶۴۵۲۰",
+        "mobile": "۰۹۱۲۳۴۹۸۷۱۱",
+        "email": "info@jonoub-sadid.com",
+        "address": "اهواز، کیانپارس، خیابان مهر شرقی، پلاک ۳۴ / کارگاه مستقر در سایت پتروشیمی بندر امام",
+        "evaluationScore": 94,
+        "status": "active",
+        "notes": "پیمانکار احداث پایپ‌رک فلزی شریانی و سوله انبار محصولات بسپاران با عملکرد ممتاز و رعایت دقیق HSE",
+        "createdAt": "۱۴۰۲/۰۱/۲۰"
+      }
+    ],
+    "consultants": [
+      {
+        "id": "cns-04",
+        "name": "شرکت مهندسین مشاور انرژی و فرآیند نوین کارون",
+        "ceoName": "دکتر علیرضا کاظمی",
+        "representative": "مهندس نیلوفر بهرامی (مدیر بخش تأسیسات و انرژی)",
+        "nationalId": "۱۰۸۶۱۸۹۰۳۴۵",
+        "regNumber": "۱۴۲۳۰",
+        "grade": "پایه ۱ بهینه‌سازی انرژی، تأسیسات برق و ایمنی صنعتی",
+        "specialty": "طراحی سیستم‌های اطفای حریق، شبکه‌های پمپاژ آب آتش‌نشانی، ایستگاه‌های برق اضطراری و ارزیابی ریسک FMEA",
+        "phone": "۰۶۱-۳۳۳۸۴۵۱۰",
+        "mobile": "۰۹۱۶۲۲۲۶۶۰۰",
+        "email": "karun.energy.consult@gmail.com",
+        "address": "اهواز، امانیه، خیابان دز، مجتمع هیدرو، واحد ۴",
+        "evaluationScore": 90,
+        "status": "active",
+        "notes": "مشاور طراح ایستگاه آتش‌نشانی ۳ و مخزن بتنی ۵۰۰۰ مترمکعبی اطفای حریق مجتمع",
+        "createdAt": "۱۴۰۲/۰۵/۲۵"
+      },
+      {
+        "id": "cns-02",
+        "name": "مهندسین مشاور آب و محیط‌زیست خلیج فارس",
+        "ceoName": "دکتر فرشاد افشار",
+        "representative": "دکتر مونا رادمنش (سرپرست تیم مطالعات و نظارت محیط‌زیست)",
+        "nationalId": "۱۰۱۰۳۳۷۲۱۸۰",
+        "regNumber": "۳۴۲۱۱",
+        "grade": "پایه ۱ تأسیسات آب و فاضلاب و محیط‌زیست",
+        "specialty": "مطالعات بازچرخانی پساب‌های صنعتی (ZLD)، طراحی هیدرولیکی شبکه‌های آب خنک‌کننده و مدل‌سازی تخلیه به خوریات",
+        "phone": "۰۲۱-۸۸۴۳۲۱۹۰",
+        "mobile": "۰۹۱۲۴۴۴۷۱۸۲",
+        "email": "info@persian-gulf-env.org",
+        "address": "تهران، خیابان سهروردی شمالی، کوچه خرمشهر، پلاک ۱۸",
+        "evaluationScore": 95,
+        "status": "active",
+        "notes": "مشاور طراح و ناظر عالیه خطوط لوله آب خنک‌کننده و مطالعات هیدرولیک سیلاب و رواناب‌های سایت ۴",
+        "createdAt": "۱۴۰۲/۰۴/۱۵"
+      },
+      {
+        "id": "cns-05",
+        "name": "مهندسین مشاور بنادر و سواحل دریاگستر پارس",
+        "ceoName": "دکتر بهروز دریایی",
+        "representative": "مهندس فرهاد قنبری (ناظر عالیه سازه‌های دریایی)",
+        "nationalId": "۱۰۱۰۴۹۸۲۱۶۶",
+        "regNumber": "۲۸۹۳۰",
+        "grade": "پایه ۱ مهندسی بنادر، اسکله‌ها و حفاظت سواحل",
+        "specialty": "طراحی و ارزیابی سلامت سازه‌ای اسکله‌های صادراتی نفت و پتروشیمی، دینامیک پهلوگیری کشتی‌ها و حفاظت کاتدی",
+        "phone": "۰۶۱-۵۲۳۳۸۹۰۰",
+        "mobile": "۰۹۱۲۴۴۹۰۱۸۲",
+        "email": "info@daryagostar.ir",
+        "address": "بندر امام خمینی، بلوار شهید چمران، برج ساحل، طبقه ۵",
+        "evaluationScore": 94,
+        "status": "active",
+        "notes": "مشاور طراح و نظارت عالیه پروژه تعمیرات اساسی، ژاکتینگ و بهسازی اسکله صادراتی شماره ۴",
+        "createdAt": "۱۴۰۲/۰۶/۱۰"
+      },
+      {
+        "id": "cns-01",
+        "name": "مهندسین مشاور سازه‌پردازان پترو",
+        "ceoName": "دکتر محسن یوسفی",
+        "representative": "مهندس الهام زمانی (سرپرست دستگاه نظارت عالیه)",
+        "nationalId": "۱۰۱۰۱۹۴۸۲۳۳",
+        "regNumber": "۱۶۴۰۲",
+        "grade": "پایه ۱ تخصص صنایع نفت، گاز و پتروشیمی و سازه",
+        "specialty": "طراحی پایه و تفصیلی، تحلیل سازه‌ای پایپ‌رک‌ها با نرم‌افزارهای SAP/STAAD، تحلیل المان محدود و نظارت کارگاهی",
+        "phone": "۰۲۱-۲۲۶۵۴۱۸۰",
+        "mobile": "۰۹۱۲۵۵۵۱۴۲۳",
+        "email": "contact@sazehpardazan.ir",
+        "address": "تهران، خیابان ولیعصر، نرسیده به میدان ونک، برج نگین، طبقه ۷",
+        "evaluationScore": 93,
+        "status": "active",
+        "notes": "مشاور مادر طرح‌های سازه‌ای و ابنیه پتروشیمی بندر امام، ناظر عالیه پروژه‌های پایپ‌رک و سوله انبار",
+        "createdAt": "۱۴۰۲/۰۲/۰۱"
+      },
+      {
+        "id": "cns-03",
+        "name": "مهندسین مشاور ژئوتکنیک و زمین‌پایدار زاگرس",
+        "ceoName": "دکتر کاوه رستگار",
+        "representative": "مهندس مهدی جهانگیری (سرپرست آزمایشگاه و مطالعات صحرایی)",
+        "nationalId": "۱۰۱۰۲۶۷۸۹۰۴",
+        "regNumber": "۲۵۱۹۰",
+        "grade": "پایه ۱ ژئوتکنیک و مقاومت مصالح",
+        "specialty": "مطالعات مکانیک خاک ساحلی، تحلیل باربری استاتیکی و دینامیکی شمع‌ها، پهنه‌بندی روانگرایی و نشست تحکیمی",
+        "phone": "۰۲۱-۸۸۶۵۱۱۰۲",
+        "mobile": "۰۹۱۲۷۷۷۹۹۱۱",
+        "email": "info@zagros-geo.com",
+        "address": "تهران، سعادت‌آباد، خیابان سرو غربی، شماره ۸۲",
+        "evaluationScore": 92,
+        "status": "active",
+        "notes": "مشاور مادر مطالعات ژئوتکنیک بستر سازه‌های سنگین و پایپ‌رک‌های حاشیه خوریات خورموسی",
+        "createdAt": "۱۴۰۲/۰۳/۲۰"
+      }
+    ]
+  },
+  "attendanceRecords": [],
+  "roles": [
+    {
+      "id": "role_client",
+      "name": "واحد مشتری و بهره‌بردار (کارفرما)",
+      "description": "مشاهده پرونده پروژه‌های واحد، تراز مالی و زمان‌بندی بهره‌برداری",
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":false,\"canApproveStatements\":false,\"canManagePayments\":false,\"canSubmitReports\":false,\"canManageIssues\":false,\"canManageRisks\":false,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":false,\"canAccessContractors\":false,\"canAccessConsultants\":false,\"canAccessClients\":true}",
+      "sectionPermissions": "{\"general\":\"view\",\"reports\":\"view\",\"financials\":\"view\",\"advances_amendments\":\"view\",\"issues\":\"view\",\"risks\":\"view\",\"stakeholders\":\"view\",\"attachments\":\"view\",\"media\":\"view\"}",
+      "allowedPillars": "[\"clients\"]",
+      "permissionSet": "[\"project.view\",\"contractFinance.view\",\"statements.view\",\"payments.view\",\"amendments.view\",\"advances.view\",\"reports.view\",\"issues.view\",\"risks.view\",\"stakeholders.view\",\"attachments.view\",\"media.view\",\"clients.view\"]",
+      "isSystem": 0
+    },
+    {
+      "id": "role_consultant",
+      "name": "مهندس مشاور و دستگاه نظارت",
+      "description": "بررسی و تایید پیشرفت فیزیکی، کنترل کیفی، ارزیابی ریسک‌ها و نظارت عالیه",
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canApproveStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":true,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":true,\"canAccessContractors\":true,\"canAccessConsultants\":true,\"canAccessClients\":false}",
+      "sectionPermissions": "{\"general\":\"view\",\"reports\":\"edit\",\"financials\":\"view\",\"advances_amendments\":\"view\",\"issues\":\"edit\",\"risks\":\"edit\",\"stakeholders\":\"view\",\"attachments\":\"edit\",\"media\":\"edit\"}",
+      "allowedPillars": "[\"supervision\",\"consultants\",\"contractors\"]",
+      "permissionSet": "[\"project.view\",\"contractFinance.view\",\"statements.view\",\"payments.view\",\"amendments.view\",\"advances.view\",\"reports.view\",\"reports.edit\",\"issues.view\",\"issues.edit\",\"risks.view\",\"risks.edit\",\"stakeholders.view\",\"attachments.view\",\"attachments.edit\",\"media.view\",\"media.edit\",\"supervisors.view\",\"contractors.view\",\"consultants.view\"]",
+      "isSystem": 0
+    },
+    {
+      "id": "role_contractor",
+      "name": "پیمانکار اجرایی طرف قرارداد",
+      "description": "مشاهده پروژه‌های اختصاصی، ارسال گزارش کارگاهی، ثبت و پیگیری صورت‌وضعیت‌ها",
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canApproveStatements\":false,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":false,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":true,\"canAccessContractors\":true,\"canAccessConsultants\":false,\"canAccessClients\":false}",
+      "sectionPermissions": "{\"general\":\"view\",\"reports\":\"edit\",\"financials\":\"edit\",\"advances_amendments\":\"view\",\"issues\":\"edit\",\"risks\":\"view\",\"stakeholders\":\"view\",\"attachments\":\"edit\",\"media\":\"edit\"}",
+      "allowedPillars": "[\"contractors\",\"supervision\"]",
+      "permissionSet": "[\"project.view\",\"contractFinance.view\",\"contractFinance.edit\",\"statements.view\",\"statements.edit\",\"payments.view\",\"amendments.view\",\"advances.view\",\"reports.view\",\"reports.edit\",\"issues.view\",\"issues.edit\",\"risks.view\",\"stakeholders.view\",\"attachments.view\",\"attachments.edit\",\"media.view\",\"media.edit\",\"supervisors.view\",\"contractors.view\"]",
+      "isSystem": 0
+    },
+    {
+      "id": "role_custom_1795467032810_lohn",
+      "name": "نقش آزمایشی",
+      "description": "",
+      "permissions": "{}",
+      "sectionPermissions": "{}",
+      "allowedPillars": "[]",
+      "permissionSet": "[\"project.view\",\"contractFinance.view\",\"statements.view\",\"payments.view\",\"amendments.view\",\"advances.view\",\"advances.edit\",\"reports.view\",\"reports.edit\",\"issues.view\",\"issues.edit\",\"risks.view\",\"risks.edit\",\"stakeholders.view\",\"stakeholders.edit\",\"attachments.view\",\"attachments.delete\",\"media.view\",\"media.delete\",\"budgets.view\",\"budgets.delete\",\"staff.view\",\"staff.delete\",\"supervisors.view\",\"supervisors.delete\"]",
+      "isSystem": 0
+    },
+    {
+      "id": "role_personnel",
+      "name": "پرسنل امور زیربنایی",
+      "description": "کارشناسان و ناظران کارفرما، پایش پیشرفت فیزیکی، ثبت گزارش‌ها و موانع",
+      "permissions": "{\"canCreateProject\":true,\"canEditProject\":true,\"canDeleteProject\":false,\"canManageStatements\":true,\"canApproveStatements\":true,\"canManagePayments\":true,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":true,\"canManageDirectory\":true,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":true,\"canAccessCostCenters\":true,\"canAccessInfrastructurePersonnel\":true,\"canAccessSupervision\":true,\"canAccessContractors\":true,\"canAccessConsultants\":true,\"canAccessClients\":true}",
+      "sectionPermissions": "{\"general\":\"edit\",\"reports\":\"edit\",\"financials\":\"edit\",\"advances_amendments\":\"edit\",\"issues\":\"edit\",\"risks\":\"edit\",\"stakeholders\":\"edit\",\"attachments\":\"edit\",\"media\":\"edit\"}",
+      "allowedPillars": "[\"infrastructurePersonnel\",\"supervision\",\"contractors\",\"consultants\",\"clients\"]",
+      "permissionSet": "[\"project.view\",\"project.create\",\"project.edit\",\"contractFinance.view\",\"contractFinance.edit\",\"statements.view\",\"statements.edit\",\"payments.view\",\"payments.edit\",\"amendments.view\",\"amendments.edit\",\"advances.view\",\"advances.edit\",\"reports.view\",\"reports.edit\",\"issues.view\",\"issues.edit\",\"risks.view\",\"risks.edit\",\"stakeholders.view\",\"stakeholders.edit\",\"attachments.view\",\"attachments.edit\",\"media.view\",\"media.edit\",\"financialDashboard.view\",\"budgets.view\",\"staff.view\",\"staff.edit\",\"staff.delete\",\"supervisors.view\",\"supervisors.edit\",\"supervisors.delete\",\"contractors.view\",\"contractors.edit\",\"contractors.delete\",\"consultants.view\",\"consultants.edit\",\"consultants.delete\",\"clients.view\",\"clients.edit\",\"clients.delete\"]",
+      "isSystem": 0
+    }
+  ],
+  "users": [
+    {
+      "id": "usr_abniroo",
+      "username": "abniroo",
+      "displayName": "شرکت آب‌نیرو بندر امام (مشتری/بهره‌بردار)",
+      "role": "client",
+      "linkedEntityId": "cli-01",
+      "linkedEntityName": "شرکت آب‌نیرو بندر امام (تولید و توزیع یوتیلیتی)",
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":false,\"canManagePayments\":false,\"canSubmitReports\":false,\"canManageIssues\":false,\"canManageRisks\":false,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false}",
+      "isActive": 1,
+      "avatarUrl": "preset:5",
+      "projectAccess": null,
+      "allowedProjectIds": null,
+      "allowedPillars": null,
+      "roleId": "role_client",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_rezaei",
+      "username": "rezaei",
+      "displayName": "مهندس علیرضا رضایی (امور زیربنایی)",
+      "role": "personnel",
+      "linkedEntityId": "inf-01",
+      "linkedEntityName": "مهندس علیرضا رضایی",
+      "permissions": "{}",
+      "isActive": 1,
+      "avatarUrl": "preset:7",
+      "projectAccess": "{\"scope\":\"specific\",\"allowedProjectIds\":[\"proj-bipc-piperack-01\"]}",
+      "allowedProjectIds": "[\"proj-bipc-piperack-01\"]",
+      "allowedPillars": null,
+      "roleId": "role_personnel",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_sadid",
+      "username": "sadid",
+      "displayName": "شرکت مهندسی جنوب سدید (پیمانکار)",
+      "role": "contractor",
+      "linkedEntityId": "cnt-01",
+      "linkedEntityName": "شرکت مهندسی و ساختمانی جنوب سدید",
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":false,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false}",
+      "isActive": 1,
+      "avatarUrl": "preset:2",
+      "projectAccess": "{\"scope\":\"specific\"}",
+      "allowedProjectIds": "[\"proj-bipc-piperack-01\"]",
+      "allowedPillars": null,
+      "roleId": "role_contractor",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_sazepardazan",
+      "username": "sazepardazan",
+      "displayName": "مهندسین مشاور سازه‌پردازان پترو (مشاور/ناظر)",
+      "role": "consultant",
+      "linkedEntityId": "cns-01",
+      "linkedEntityName": "مهندسین مشاور سازه‌پردازان پترو",
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":true,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false}",
+      "isActive": 1,
+      "avatarUrl": "preset:2",
+      "projectAccess": null,
+      "allowedProjectIds": null,
+      "allowedPillars": null,
+      "roleId": "role_consultant",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_1795447318535_nism",
+      "username": "test.user1",
+      "displayName": "کاربر تست ۱",
+      "role": "client",
+      "linkedEntityId": null,
+      "linkedEntityName": null,
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":false,\"canApproveStatements\":false,\"canManagePayments\":false,\"canSubmitReports\":false,\"canManageIssues\":false,\"canManageRisks\":false,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":false,\"canAccessContractors\":false,\"canAccessConsultants\":false,\"canAccessClients\":true}",
+      "isActive": 1,
+      "avatarUrl": "preset:5",
+      "projectAccess": null,
+      "allowedProjectIds": null,
+      "allowedPillars": "[\"clients\"]",
+      "roleId": "role_client",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_1795447318601_r6ql",
+      "username": "test.user2",
+      "displayName": "کاربر تست ۲",
+      "role": "consultant",
+      "linkedEntityId": null,
+      "linkedEntityName": null,
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canApproveStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":true,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":true,\"canAccessContractors\":true,\"canAccessConsultants\":true,\"canAccessClients\":false}",
+      "isActive": 1,
+      "avatarUrl": "preset:2",
+      "projectAccess": null,
+      "allowedProjectIds": null,
+      "allowedPillars": "[\"supervision\",\"consultants\",\"contractors\"]",
+      "roleId": "role_consultant",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_1795447318642_6a1t",
+      "username": "test.user3",
+      "displayName": "کاربر تست ۳",
+      "role": "consultant",
+      "linkedEntityId": null,
+      "linkedEntityName": null,
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canApproveStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":true,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":true,\"canAccessContractors\":true,\"canAccessConsultants\":true,\"canAccessClients\":false}",
+      "isActive": 1,
+      "avatarUrl": "preset:5",
+      "projectAccess": null,
+      "allowedProjectIds": null,
+      "allowedPillars": "[\"supervision\",\"consultants\",\"contractors\"]",
+      "roleId": "role_consultant",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_1795447318681_hn04",
+      "username": "test.user4",
+      "displayName": "کاربر تست ۴",
+      "role": "consultant",
+      "linkedEntityId": null,
+      "linkedEntityName": null,
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canApproveStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":true,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":true,\"canAccessContractors\":true,\"canAccessConsultants\":true,\"canAccessClients\":false}",
+      "isActive": 1,
+      "avatarUrl": "preset:5",
+      "projectAccess": null,
+      "allowedProjectIds": null,
+      "allowedPillars": "[\"supervision\",\"consultants\",\"contractors\"]",
+      "roleId": "role_consultant",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    },
+    {
+      "id": "usr_1795447318724_2cdn",
+      "username": "test.user5",
+      "displayName": "کاربر تست ۵",
+      "role": "consultant",
+      "linkedEntityId": null,
+      "linkedEntityName": null,
+      "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canApproveStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":true,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false,\"canAccessFinancials\":false,\"canAccessCostCenters\":false,\"canAccessInfrastructurePersonnel\":false,\"canAccessSupervision\":true,\"canAccessContractors\":true,\"canAccessConsultants\":true,\"canAccessClients\":false}",
+      "isActive": 1,
+      "avatarUrl": "preset:4",
+      "projectAccess": null,
+      "allowedProjectIds": null,
+      "allowedPillars": "[\"supervision\",\"consultants\",\"contractors\"]",
+      "roleId": "role_consultant",
+      "inheritsRole": 1,
+      "permissionSet": null,
+      "email": null,
+      "mobile": null,
+      "phone": null,
+      "personnelCode": null
+    }
+  ],
+  "systemSettings": {
+    "addendumCeilingPercent": 25,
+    "defaultFiscalYear": "1404",
+    "maxUploadMb": 30,
+    "newPriceCeilingPercent": 10,
+    "organizationName": "امور زیربنایی پتروشیمی بندر امام (BIPC)",
+    "staleReportCriticalDays": 75
+  }
+}
