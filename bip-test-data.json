@@ -1,8 +1,8 @@
 {
   "format": "bip-test-data",
   "version": 1,
-  "exportedAt": "2026-12-08T15:58:47.889Z",
-  "appVersion": "1.27.0",
+  "exportedAt": "2026-12-19T20:13:21.923Z",
+  "appVersion": "1.42.1",
   "userPassword": "Test12345",
   "data": {
     "projects": [
@@ -181,7 +181,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-02",
@@ -191,7 +191,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-03",
@@ -201,7 +201,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-04",
@@ -211,7 +211,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-05",
@@ -221,7 +221,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-06",
@@ -231,7 +231,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-07",
@@ -241,7 +241,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-08",
@@ -251,7 +251,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-09",
@@ -261,7 +261,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-10",
@@ -271,7 +271,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-11",
@@ -281,7 +281,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-piperack-01-12",
@@ -291,7 +291,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           }
         ],
         "issues": [
@@ -653,12 +653,28 @@
             "createdAt": "1403-06-10T08:20:00Z"
           }
         ],
-        "timeExtensionDays": 540,
-        "isArchived": false,
-        "financials": {
-          "statementsTotal": 202000000000,
-          "paidTotal": 194000000000
-        },
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-piperack-01-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 25
+          },
+          {
+            "id": "bl-test-proj-bipc-piperack-01-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 48
+          },
+          {
+            "id": "bl-test-proj-bipc-piperack-01-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 72
+          },
+          {
+            "id": "bl-test-proj-bipc-piperack-01-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 92
+          }
+        ],
         "milestones": [
           {
             "id": "ms-bp-1",
@@ -682,28 +698,6 @@
             "plannedDate": "۱۴۰۴/۰۷/۲۸",
             "isContractual": true,
             "createdAt": "2026-12-01T08:00:00Z"
-          }
-        ],
-        "baselineCurve": [
-          {
-            "id": "bc-bp-1",
-            "date": "۱۴۰۳/۰۶/۳۱",
-            "plannedPercent": 15
-          },
-          {
-            "id": "bc-bp-2",
-            "date": "۱۴۰۳/۱۲/۲۹",
-            "plannedPercent": 40
-          },
-          {
-            "id": "bc-bp-3",
-            "date": "۱۴۰۴/۰۴/۳۱",
-            "plannedPercent": 72
-          },
-          {
-            "id": "bc-bp-4",
-            "date": "۱۴۰۴/۰۷/۲۸",
-            "plannedPercent": 100
           }
         ],
         "guarantees": [
@@ -814,7 +808,13 @@
             "status": "active",
             "createdAt": "2026-12-01T08:00:00Z"
           }
-        ]
+        ],
+        "timeExtensionDays": 540,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 202000000000,
+          "paidTotal": 194000000000
+        }
       },
       {
         "id": "proj-bipc-study-piperack-02",
@@ -878,7 +878,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-02",
@@ -888,7 +888,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-03",
@@ -898,7 +898,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-04",
@@ -908,7 +908,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-05",
@@ -918,7 +918,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-06",
@@ -928,7 +928,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-07",
@@ -938,7 +938,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-08",
@@ -948,7 +948,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-09",
@@ -958,7 +958,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-10",
@@ -968,7 +968,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-11",
@@ -978,7 +978,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-study-piperack-02-12",
@@ -988,7 +988,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           }
         ],
         "issues": [
@@ -1087,12 +1087,28 @@
           }
         ],
         "media": [],
-        "timeExtensionDays": 0,
-        "isArchived": false,
-        "financials": {
-          "statementsTotal": 24500000000,
-          "paidTotal": 24500000000
-        },
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-study-piperack-02-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 29
+          },
+          {
+            "id": "bl-test-proj-bipc-study-piperack-02-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 52
+          },
+          {
+            "id": "bl-test-proj-bipc-study-piperack-02-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 76
+          },
+          {
+            "id": "bl-test-proj-bipc-study-piperack-02-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 96
+          }
+        ],
         "milestones": [
           {
             "id": "ms-sp-1",
@@ -1115,7 +1131,13 @@
             "status": "released",
             "createdAt": "2026-12-01T08:00:00Z"
           }
-        ]
+        ],
+        "timeExtensionDays": 0,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 24500000000,
+          "paidTotal": 24500000000
+        }
       },
       {
         "id": "proj-bipc-cooling-water-03",
@@ -1246,7 +1268,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-02",
@@ -1256,7 +1278,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-03",
@@ -1266,7 +1288,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-04",
@@ -1276,7 +1298,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-05",
@@ -1286,7 +1308,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-06",
@@ -1296,7 +1318,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-07",
@@ -1306,7 +1328,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-08",
@@ -1316,7 +1338,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-09",
@@ -1326,7 +1348,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-10",
@@ -1336,7 +1358,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-11",
@@ -1346,7 +1368,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-cooling-water-03-12",
@@ -1356,7 +1378,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           }
         ],
         "issues": [
@@ -1524,12 +1546,28 @@
             "createdAt": "1403-06-18T11:00:00Z"
           }
         ],
-        "timeExtensionDays": 485,
-        "isArchived": false,
-        "financials": {
-          "statementsTotal": 66500000000,
-          "paidTotal": 72000000000
-        },
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-cooling-water-03-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 33
+          },
+          {
+            "id": "bl-test-proj-bipc-cooling-water-03-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 56
+          },
+          {
+            "id": "bl-test-proj-bipc-cooling-water-03-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 80
+          },
+          {
+            "id": "bl-test-proj-bipc-cooling-water-03-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 100
+          }
+        ],
         "milestones": [
           {
             "id": "ms-cw-1",
@@ -1582,7 +1620,13 @@
             "createdAt": "2026-12-01T08:00:00Z"
           }
         ],
-        "hseManHours": 260000
+        "hseManHours": 260000,
+        "timeExtensionDays": 485,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 66500000000,
+          "paidTotal": 72000000000
+        }
       },
       {
         "id": "proj-bipc-drainage-study-04",
@@ -1643,7 +1687,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-02",
@@ -1653,7 +1697,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-03",
@@ -1663,7 +1707,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-04",
@@ -1673,7 +1717,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-05",
@@ -1683,7 +1727,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-06",
@@ -1693,7 +1737,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-07",
@@ -1703,7 +1747,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-08",
@@ -1713,7 +1757,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-09",
@@ -1723,7 +1767,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-10",
@@ -1733,7 +1777,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-11",
@@ -1743,7 +1787,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-drainage-study-04-12",
@@ -1753,7 +1797,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           }
         ],
         "issues": [
@@ -1859,11 +1903,28 @@
           }
         ],
         "media": [],
-        "isArchived": false,
-        "financials": {
-          "statementsTotal": 15700000000,
-          "paidTotal": 17500000000
-        },
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-drainage-study-04-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 25
+          },
+          {
+            "id": "bl-test-proj-bipc-drainage-study-04-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 48
+          },
+          {
+            "id": "bl-test-proj-bipc-drainage-study-04-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 72
+          },
+          {
+            "id": "bl-test-proj-bipc-drainage-study-04-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 92
+          }
+        ],
         "milestones": [
           {
             "id": "ms-dr-1",
@@ -1891,7 +1952,12 @@
             "status": "active",
             "createdAt": "2026-12-01T08:00:00Z"
           }
-        ]
+        ],
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 15700000000,
+          "paidTotal": 17500000000
+        }
       },
       {
         "id": "proj-bipc-pier-jetty-05",
@@ -1987,7 +2053,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-02",
@@ -1997,7 +2063,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-03",
@@ -2007,7 +2073,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-04",
@@ -2017,7 +2083,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-05",
@@ -2027,7 +2093,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-06",
@@ -2037,7 +2103,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-07",
@@ -2047,7 +2113,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-08",
@@ -2057,7 +2123,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-09",
@@ -2067,7 +2133,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-10",
@@ -2077,7 +2143,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-11",
@@ -2087,7 +2153,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-pier-jetty-05-12",
@@ -2097,7 +2163,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-pr-test-1405-09",
@@ -2196,12 +2262,28 @@
             "createdAt": "1403-06-20T10:00:00Z"
           }
         ],
-        "timeExtensionDays": 405,
-        "isArchived": false,
-        "financials": {
-          "statementsTotal": 19600000000,
-          "paidTotal": 19600000000
-        },
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-pier-jetty-05-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 29
+          },
+          {
+            "id": "bl-test-proj-bipc-pier-jetty-05-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 52
+          },
+          {
+            "id": "bl-test-proj-bipc-pier-jetty-05-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 76
+          },
+          {
+            "id": "bl-test-proj-bipc-pier-jetty-05-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 96
+          }
+        ],
         "milestones": [
           {
             "id": "ms-pr-1",
@@ -2220,33 +2302,6 @@
             "createdAt": "2026-12-01T08:00:00Z"
           }
         ],
-        "baselineCurve": [
-          {
-            "id": "bc-pr-1",
-            "date": "۱۴۰۳/۱۲/۲۹",
-            "plannedPercent": 10
-          },
-          {
-            "id": "bc-pr-2",
-            "date": "۱۴۰۴/۰۶/۳۱",
-            "plannedPercent": 35
-          },
-          {
-            "id": "bc-pr-3",
-            "date": "۱۴۰۴/۱۲/۲۹",
-            "plannedPercent": 60
-          },
-          {
-            "id": "bc-pr-4",
-            "date": "۱۴۰۵/۰۶/۳۱",
-            "plannedPercent": 80
-          },
-          {
-            "id": "bc-pr-5",
-            "date": "۱۴۰۵/۱۱/۲۸",
-            "plannedPercent": 100
-          }
-        ],
         "guarantees": [
           {
             "id": "gr-pr-1",
@@ -2259,7 +2314,13 @@
             "status": "active",
             "createdAt": "2026-12-01T08:00:00Z"
           }
-        ]
+        ],
+        "timeExtensionDays": 405,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 19600000000,
+          "paidTotal": 19600000000
+        }
       },
       {
         "id": "proj-bipc-firestation-06",
@@ -2330,7 +2391,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-02",
@@ -2340,7 +2401,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-03",
@@ -2350,7 +2411,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-04",
@@ -2360,7 +2421,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-05",
@@ -2370,7 +2431,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-06",
@@ -2380,7 +2441,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-07",
@@ -2390,7 +2451,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-08",
@@ -2400,7 +2461,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-09",
@@ -2410,7 +2471,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-10",
@@ -2420,7 +2481,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-11",
@@ -2430,7 +2491,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-firestation-06-12",
@@ -2440,7 +2501,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           }
         ],
         "issues": [
@@ -2561,11 +2622,28 @@
             "createdAt": "1403-07-01T09:00:00Z"
           }
         ],
-        "isArchived": false,
-        "financials": {
-          "statementsTotal": 34200000000,
-          "paidTotal": 25000000000
-        },
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-firestation-06-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 33
+          },
+          {
+            "id": "bl-test-proj-bipc-firestation-06-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 56
+          },
+          {
+            "id": "bl-test-proj-bipc-firestation-06-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 80
+          },
+          {
+            "id": "bl-test-proj-bipc-firestation-06-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 100
+          }
+        ],
         "guarantees": [
           {
             "id": "gr-fs-1",
@@ -2591,7 +2669,12 @@
             "createdAt": "2026-12-01T08:00:00Z"
           }
         ],
-        "hseManHours": 180000
+        "hseManHours": 180000,
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 34200000000,
+          "paidTotal": 25000000000
+        }
       },
       {
         "id": "proj-bipc-warehouse-07",
@@ -2656,7 +2739,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-02",
@@ -2666,7 +2749,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-03",
@@ -2676,7 +2759,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-04",
@@ -2686,7 +2769,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-05",
@@ -2696,7 +2779,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-06",
@@ -2706,7 +2789,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-07",
@@ -2716,7 +2799,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-08",
@@ -2726,7 +2809,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-09",
@@ -2736,7 +2819,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-10",
@@ -2746,7 +2829,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-11",
@@ -2756,7 +2839,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-warehouse-07-12",
@@ -2766,7 +2849,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           }
         ],
         "issues": [],
@@ -2824,11 +2907,28 @@
           }
         ],
         "media": [],
-        "isArchived": false,
-        "financials": {
-          "statementsTotal": 84000000000,
-          "paidTotal": 80000000000
-        },
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-warehouse-07-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 25
+          },
+          {
+            "id": "bl-test-proj-bipc-warehouse-07-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 48
+          },
+          {
+            "id": "bl-test-proj-bipc-warehouse-07-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 72
+          },
+          {
+            "id": "bl-test-proj-bipc-warehouse-07-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 92
+          }
+        ],
         "guarantees": [
           {
             "id": "gr-wh-1",
@@ -2841,7 +2941,12 @@
             "status": "active",
             "createdAt": "2026-12-01T08:00:00Z"
           }
-        ]
+        ],
+        "isArchived": false,
+        "financials": {
+          "statementsTotal": 84000000000,
+          "paidTotal": 80000000000
+        }
       },
       {
         "id": "proj-bipc-corrosion-chem-08",
@@ -2912,7 +3017,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-02",
@@ -2922,7 +3027,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-03",
@@ -2932,7 +3037,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-04",
@@ -2942,7 +3047,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-05",
@@ -2952,7 +3057,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-06",
@@ -2962,7 +3067,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-07",
@@ -2972,7 +3077,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-08",
@@ -2982,7 +3087,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-09",
@@ -2992,7 +3097,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-10",
@@ -3002,7 +3107,7 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-11",
@@ -3012,17 +3117,17 @@
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           },
           {
             "id": "rep-test-proj-bipc-corrosion-chem-08-12",
             "date": "۱۴۰۴/۱۲/۱۵",
-            "progressPercent": 88,
+            "progressPercent": 51,
             "statusDescription": "گزارش آزمایشی پیشرفت ماهانه (داده‌ی تستی)",
             "reporterName": "داده‌ی تستی",
             "photos": [],
             "reportType": "monthly",
-            "createdAt": "2026-11-24T20:35:32.636Z"
+            "createdAt": "2026-12-19T20:10:51.137Z"
           }
         ],
         "issues": [
@@ -3074,6 +3179,28 @@
           }
         ],
         "media": [],
+        "baselineCurve": [
+          {
+            "id": "bl-test-proj-bipc-corrosion-chem-08-0",
+            "date": "۱۴۰۴/۰۳/۲۸",
+            "plannedPercent": 29
+          },
+          {
+            "id": "bl-test-proj-bipc-corrosion-chem-08-1",
+            "date": "۱۴۰۴/۰۶/۲۸",
+            "plannedPercent": 52
+          },
+          {
+            "id": "bl-test-proj-bipc-corrosion-chem-08-2",
+            "date": "۱۴۰۴/۰۹/۲۸",
+            "plannedPercent": 76
+          },
+          {
+            "id": "bl-test-proj-bipc-corrosion-chem-08-3",
+            "date": "۱۴۰۴/۱۱/۲۸",
+            "plannedPercent": 96
+          }
+        ],
         "isArchived": false,
         "financials": {
           "statementsTotal": 0,
@@ -4168,12 +4295,12 @@
       "username": "sadid",
       "displayName": "شرکت مهندسی جنوب سدید (پیمانکار)",
       "role": "contractor",
-      "linkedEntityId": "cnt-01",
+      "linkedEntityId": "con-01",
       "linkedEntityName": "شرکت مهندسی و ساختمانی جنوب سدید",
       "permissions": "{\"canCreateProject\":false,\"canEditProject\":false,\"canDeleteProject\":false,\"canManageStatements\":true,\"canManagePayments\":false,\"canSubmitReports\":true,\"canManageIssues\":true,\"canManageRisks\":false,\"canManageDirectory\":false,\"canManageBudgets\":false,\"canAccessAdminPanel\":false}",
       "isActive": 1,
       "avatarUrl": "preset:2",
-      "projectAccess": "{\"scope\":\"specific\"}",
+      "projectAccess": "{\"scope\":\"specific\",\"allowedProjectIds\":[\"proj-bipc-piperack-01\"]}",
       "allowedProjectIds": "[\"proj-bipc-piperack-01\"]",
       "allowedPillars": null,
       "roleId": "role_contractor",
@@ -4314,9 +4441,61 @@
   "systemSettings": {
     "addendumCeilingPercent": 25,
     "defaultFiscalYear": "1404",
+    "defaultProjectLocation": "منطقه عملیاتی BIPC",
     "maxUploadMb": 30,
     "newPriceCeilingPercent": 10,
     "organizationName": "امور زیربنایی پتروشیمی بندر امام (BIPC)",
+    "projectStages": [
+      {
+        "id": "definition",
+        "label": "تعریف و امکان‌سنجی",
+        "color": "sky",
+        "active": true
+      },
+      {
+        "id": "studies",
+        "label": "مطالعات و طراحی",
+        "color": "indigo",
+        "active": true
+      },
+      {
+        "id": "tender",
+        "label": "مناقصه و ارجاع کار",
+        "color": "amber",
+        "active": true
+      },
+      {
+        "id": "contract",
+        "label": "عقد قرارداد و تجهیز کارگاه",
+        "color": "teal",
+        "active": true
+      },
+      {
+        "id": "execution",
+        "label": "اجرای عملیات",
+        "color": "blue",
+        "active": true
+      },
+      {
+        "id": "provisional_handover",
+        "label": "تحویل موقت",
+        "color": "emerald",
+        "active": true
+      },
+      {
+        "id": "warranty",
+        "label": "دوره تضمین و رفع نقص",
+        "color": "purple",
+        "active": true
+      },
+      {
+        "id": "final_handover",
+        "label": "تحویل قطعی و خاتمه",
+        "color": "slate",
+        "active": true
+      }
+    ],
     "staleReportCriticalDays": 75
-  }
+  },
+  "files": {}
 }
